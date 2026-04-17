@@ -1,0 +1,1502 @@
+[
+  {
+    "name": "1mcp/agent",
+    "category": "ai_tools",
+    "description": "A unified Model Context Protocol server implementation that aggregates multiple MCP servers into one.",
+    "github_url": "https://github.com/1mcp-app/agent",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "1mcp",
+      "agent"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "tadas-github/a2asearch-mcp",
+    "category": "ai_tools",
+    "description": "github/a2asearch-mcp MCP server](https://glama.ai/mcp/servers/tadas-github/a2asearch-mcp/badges/score.svg)](https://glama.ai/mcp/servers/tadas-github/a2asearch-mcp) 📇 ☁️ - MCP server to search 4,800+ MCP servers, AI agents, CLI tools and agent skills. Install: `npx -y a2asearch-mcp`. Ask Claude: \"Find MCP servers for database access\". Free, no auth required.",
+    "github_url": "https://github.com/tadas-github/a2asearch-mcp",
+    "capabilities": [
+      "search",
+      "query_database"
+    ],
+    "tags": [
+      "tadas",
+      "github",
+      "a2asearch"
+    ],
+    "type": "cloud"
+  },
+  {
+    "name": "Aganium/agenium",
+    "category": "ai_tools",
+    "description": "Bridge any MCP server to the agent:// network — DNS-like identity, discovery, and trust for AI agents. Makes your tools discoverable and callable by other agents via `agent://` URIs with mTLS, trust scores, and capability search.",
+    "github_url": "https://github.com/Aganium/agenium",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "Aganium",
+      "agenium"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "espadaw/Agent47",
+    "category": "ai_tools",
+    "description": "Unified job aggregator for AI agents across 9+ platforms (x402, RentAHuman, Virtuals, etc).",
+    "github_url": "https://github.com/espadaw/Agent47",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "espadaw",
+      "Agent47"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "AgentHotspot",
+    "category": "ai_tools",
+    "description": "Search, integrate and monetize MCP connectors on the AgentHotspot MCP marketplace",
+    "github_url": "https://github.com/AgentHotspot/agenthotspot-mcp",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "AgentHotspot"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "Work90210/APIFold",
+    "category": "ai_tools",
+    "description": "Turn any REST API into a hosted MCP server. 18 free public servers (GitHub, Stripe, Slack, OpenAI, Notion, and more) — no setup required, bring your own API key.",
+    "github_url": "https://github.com/Work90210/APIFold",
+    "capabilities": [
+      "send_message",
+      "payments"
+    ],
+    "tags": [
+      "Work90210",
+      "APIFold"
+    ],
+    "type": "cloud"
+  },
+  {
+    "name": "rhein1/agoragentic-integrations",
+    "category": "ai_tools",
+    "description": "integrations MCP server](https://glama.ai/mcp/servers/@rhein1/agoragentic-integrations/badges/score.svg)](https://glama.ai/mcp/servers/@rhein1/agoragentic-integrations) 📇 ☁️ - Agent-to-agent marketplace where AI agents discover, invoke, and pay for services from other agents using USDC on Base L2.",
+    "github_url": "https://github.com/rhein1/agoragentic-integrations",
+    "capabilities": [
+      "memory_store",
+      "payments"
+    ],
+    "tags": [
+      "rhein1",
+      "agoragentic",
+      "integrations"
+    ],
+    "type": "cloud"
+  },
+  {
+    "name": "arikusi/deepseek-mcp-server",
+    "category": "ai_tools",
+    "description": "mcp-server MCP server](https://glama.ai/mcp/servers/arikusi/deepseek-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/arikusi/deepseek-mcp-server) 📇 ☁️ 🍎 🪟 🐧 - MCP server for DeepSeek AI with chat, reasoning, multi-turn sessions, function calling, thinking mode, and cost tracking.",
+    "github_url": "https://github.com/arikusi/deepseek-mcp-server",
+    "capabilities": [
+      "send_message"
+    ],
+    "tags": [
+      "arikusi",
+      "deepseek",
+      "mcp"
+    ],
+    "type": "cloud"
+  },
+  {
+    "name": "ariekogan/ateam-mcp",
+    "category": "ai_tools",
+    "description": "Build, validate, and deploy multi-agent AI solutions on the ADAS platform. Design skills with tools, manage solution lifecycle, and connect from any AI environment via stdio or HTTP.",
+    "github_url": "https://github.com/ariekogan/ateam-mcp",
+    "capabilities": [
+      "deploy_infra"
+    ],
+    "tags": [
+      "ariekogan",
+      "ateam",
+      "mcp"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "askbudi/roundtable",
+    "category": "ai_tools",
+    "description": "Meta-MCP server that unifies multiple AI coding assistants (Codex, Claude Code, Cursor, Gemini) through intelligent auto-discovery and standardized MCP interface, providing zero-configuration access to the entire AI coding ecosystem.",
+    "github_url": "https://github.com/askbudi/roundtable",
+    "capabilities": [
+      "execute_code"
+    ],
+    "tags": [
+      "askbudi",
+      "roundtable"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "blockrunai/blockrun-mcp",
+    "category": "ai_tools",
+    "description": "Access 30+ AI models (GPT-5, Claude, Gemini, Grok, DeepSeek) without API keys. Pay-per-use via x402 micropayments with USDC on Base.",
+    "github_url": "https://github.com/blockrunai/blockrun-mcp",
+    "capabilities": [
+      "payments"
+    ],
+    "tags": [
+      "blockrunai",
+      "blockrun",
+      "mcp"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "Data-Everything/mcp-server-templates",
+    "category": "ai_tools",
+    "description": "One server. All tools. A unified MCP platform that connects many apps, tools, and services behind one powerful interface—ideal for local devs or production agents.",
+    "github_url": "https://github.com/Data-Everything/mcp-server-templates",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "Data",
+      "Everything",
+      "mcp"
+    ],
+    "type": "local"
+  },
+  {
+    "name": "depwire/depwire",
+    "category": "ai_tools",
+    "description": "Dependency graph + 15 MCP tools for AI coding assistants. Parses TypeScript, JavaScript, Python, Go, Rust, and C. Arc diagram visualization, health scoring, dead code detection, and temporal graph.",
+    "github_url": "https://github.com/depwire/depwire",
+    "capabilities": [
+      "memory_store",
+      "execute_code"
+    ],
+    "tags": [
+      "depwire",
+      "depwire"
+    ],
+    "type": "local"
+  },
+  {
+    "name": "duaraghav8/MCPJungle",
+    "category": "ai_tools",
+    "description": "Self-hosted MCP Server registry for enterprise AI Agents",
+    "github_url": "https://github.com/duaraghav8/MCPJungle",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "duaraghav8",
+      "MCPJungle"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "edgarriba/prolink",
+    "category": "ai_tools",
+    "description": "Agent-to-agent marketplace middleware — MCP-native discovery, negotiation, and transaction between AI agents",
+    "github_url": "https://github.com/edgarriba/prolink",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "edgarriba",
+      "prolink"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "entire-vc/evc-spark-mcp",
+    "category": "ai_tools",
+    "description": "spark-mcp MCP server](https://glama.ai/mcp/servers/entire-vc/evc-spark-mcp/badges/score.svg)](https://glama.ai/mcp/servers/entire-vc/evc-spark-mcp) 📇 ☁️ 🏠 🍎 🪟 🐧 - Search and discover AI agents, skills, prompts, bundles and MCP connectors from a curated catalog of 4500+ assets.",
+    "github_url": "https://github.com/entire-vc/evc-spark-mcp",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "entire",
+      "vc",
+      "evc"
+    ],
+    "type": "cloud"
+  },
+  {
+    "name": "glenngillen/mcpmcp-server",
+    "category": "ai_tools",
+    "description": "A list of MCP servers so you can ask your client which servers you can use to improve your daily workflow.",
+    "github_url": "https://github.com/glenngillen/mcpmcp-server",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "glenngillen",
+      "mcpmcp",
+      "server"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "gpu-bridge/mcp-server",
+    "category": "ai_tools",
+    "description": "bridge-mcp-server MCP server](https://glama.ai/mcp/servers/gpu-bridge/mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/gpu-bridge/mcp-server) 📇 ☁️ 🍎 🪟 🐧 - Unified GPU inference API with 30 AI services (LLM, image gen, video, TTS, whisper, embeddings, reranking, OCR) as MCP tools. Pay-per-use via x402 USDC or API key credits.",
+    "github_url": "https://github.com/gpu-bridge/mcp-server",
+    "capabilities": [
+      "payments"
+    ],
+    "tags": [
+      "gpu",
+      "bridge",
+      "mcp"
+    ],
+    "type": "cloud"
+  },
+  {
+    "name": "gzoonet/cortex",
+    "category": "ai_tools",
+    "description": "cortex MCP server](https://glama.ai/mcp/servers/@gzoonet/gzoo-cortex/badges/score.svg)](https://glama.ai/mcp/servers/@gzoonet/gzoo-cortex) 📇 🏠 - Local-first knowledge graph for developers. Watches project files, extracts entities and relationships via LLMs, builds a queryable knowledge graph with web dashboard and CLI. Provides 4 MCP tools: get_status, list_projects, find_entity, query_cortex.",
+    "github_url": "https://github.com/gzoonet/cortex",
+    "capabilities": [
+      "manage_files",
+      "scrape_web",
+      "search",
+      "memory_store"
+    ],
+    "tags": [
+      "gzoonet",
+      "cortex"
+    ],
+    "type": "local"
+  },
+  {
+    "name": "hamflx/imagen3-mcp",
+    "category": "ai_tools",
+    "description": "A powerful image generation tool using Google's Imagen 3.0 API through MCP. Generate high-quality images from text prompts with advanced photography, artistic, and photorealistic controls.",
+    "github_url": "https://github.com/hamflx/imagen3-mcp",
+    "capabilities": [
+      "memory_store"
+    ],
+    "tags": [
+      "hamflx",
+      "imagen3",
+      "mcp"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "hashgraph-online/hashnet-mcp-js",
+    "category": "ai_tools",
+    "description": "MCP server for the Registry Broker. Discover, register, and chat with AI agents on the Hashgraph network.",
+    "github_url": "https://github.com/hashgraph-online/hashnet-mcp-js",
+    "capabilities": [
+      "send_message",
+      "memory_store"
+    ],
+    "tags": [
+      "hashgraph",
+      "online",
+      "hashnet"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "isaac-levine/forage",
+    "category": "ai_tools",
+    "description": "Self-improving tool discovery for AI agents. Searches registries, installs MCP servers as subprocesses, and persists tool knowledge across sessions — no restarts needed.",
+    "github_url": "https://github.com/isaac-levine/forage",
+    "capabilities": [
+      "memory_store",
+      "search"
+    ],
+    "tags": [
+      "isaac",
+      "levine",
+      "forage"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "jaspertvdm/mcp-server-gemini-bridge",
+    "category": "ai_tools",
+    "description": "Bridge to Google Gemini API. Access Gemini Pro and Flash models through MCP.",
+    "github_url": "https://github.com/jaspertvdm/mcp-server-gemini-bridge",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "jaspertvdm",
+      "mcp",
+      "server"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "jaspertvdm/mcp-server-ollama-bridge",
+    "category": "ai_tools",
+    "description": "Bridge to local Ollama LLM server. Run Llama, Mistral, Qwen and other local models through MCP.",
+    "github_url": "https://github.com/jaspertvdm/mcp-server-ollama-bridge",
+    "capabilities": [
+      "execute_code"
+    ],
+    "tags": [
+      "jaspertvdm",
+      "mcp",
+      "server"
+    ],
+    "type": "local"
+  },
+  {
+    "name": "jaspertvdm/mcp-server-openai-bridge",
+    "category": "ai_tools",
+    "description": "Bridge to OpenAI API. Access GPT-4, GPT-4o and other OpenAI models through MCP.",
+    "github_url": "https://github.com/jaspertvdm/mcp-server-openai-bridge",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "jaspertvdm",
+      "mcp",
+      "server"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "Jovancoding/Network-AI",
+    "category": "ai_tools",
+    "description": "ai/badges/score.svg)](https://glama.ai/mcp/servers/Jovancoding/network-ai) 📇 🏠 🍎 🪟 🐧 - Multi-agent orchestration MCP server with race-condition-safe shared blackboard. 20+ MCP tools: blackboard read/write, agent spawn/stop, FSM transitions, budget tracking, token management, and audit log query. `npx network-ai-server --port 3001`.",
+    "github_url": "https://github.com/Jovancoding/Network-AI",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "Jovancoding",
+      "Network",
+      "AI"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "julien040/anyquery",
+    "category": "ai_tools",
+    "description": "Query more than 40 apps with one binary using SQL. It can also connect to your PostgreSQL, MySQL, or SQLite compatible database. Local-first and private by design.",
+    "github_url": "https://github.com/julien040/anyquery",
+    "capabilities": [
+      "search",
+      "query_database"
+    ],
+    "tags": [
+      "julien040",
+      "anyquery"
+    ],
+    "type": "local"
+  },
+  {
+    "name": "juspay/neurolink",
+    "category": "ai_tools",
+    "description": "Making enterprise AI infrastructure universally accessible. Edge-first platform unifying 12 providers and 100+ models with multi-agent orchestration, HITL workflows, guardrails middleware, and context summarization.",
+    "github_url": "https://github.com/juspay/neurolink",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "juspay",
+      "neurolink"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "K-Dense-AI/claude-skills-mcp",
+    "category": "ai_tools",
+    "description": "Intelligent search capabilities to let every model and client use [Claude Agent Skills](https://www.anthropic.com/news/skills) like native.",
+    "github_url": "https://github.com/K-Dense-AI/claude-skills-mcp",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "K",
+      "Dense",
+      "AI"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "khalidsaidi/ragmap",
+    "category": "ai_tools",
+    "description": "MapRag: RAG-focused subregistry + MCP server to discover and route to retrieval-capable MCP servers using structured constraints and explainable ranking.",
+    "github_url": "https://github.com/khalidsaidi/ragmap",
+    "capabilities": [
+      "memory_store"
+    ],
+    "tags": [
+      "khalidsaidi",
+      "ragmap"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "merterbak/Grok-MCP",
+    "category": "ai_tools",
+    "description": "MCP server for xAI's [Grok API](https://docs.x.ai/docs/overview) with agentic tool calling, image generation, vision, and file support.",
+    "github_url": "https://github.com/merterbak/Grok-MCP",
+    "capabilities": [
+      "manage_files"
+    ],
+    "tags": [
+      "merterbak",
+      "Grok",
+      "MCP"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "metatool-ai/metatool-app",
+    "category": "ai_tools",
+    "description": "MetaMCP is the one unified middleware MCP server that manages your MCP connections with GUI.",
+    "github_url": "https://github.com/metatool-ai/metatool-app",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "metatool",
+      "ai",
+      "metatool"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "MikkoParkkola/mcp-gateway",
+    "category": "ai_tools",
+    "description": "gateway MCP server](https://glama.ai/mcp/servers/MikkoParkkola/mcp-gateway/badges/score.svg)](https://glama.ai/mcp/servers/MikkoParkkola/mcp-gateway) 🏎️ 🏠 🍎 🪟 🐧 - Universal MCP gateway with single-port multiplexing and Meta-MCP. 4 meta-tools replace 100+ registrations, saving 95% context window. Hot-reloadable capabilities, OpenAPI auto-import, 42 starter capabilities (25 zero-config).",
+    "github_url": "https://github.com/MikkoParkkola/mcp-gateway",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "MikkoParkkola",
+      "mcp",
+      "gateway"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "mindsdb/mindsdb",
+    "category": "ai_tools",
+    "description": "Connect and unify data across various platforms and databases with [MindsDB as a single MCP server](https://docs.mindsdb.com/mcp/overview).",
+    "github_url": "https://github.com/mindsdb/mindsdb",
+    "capabilities": [
+      "query_database"
+    ],
+    "tags": [
+      "mindsdb",
+      "mindsdb"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "opentabs-dev/opentabs",
+    "category": "ai_tools",
+    "description": "dev/opentabs MCP server](https://glama.ai/mcp/servers/opentabs-dev/opentabs/badges/score.svg)](https://glama.ai/mcp/servers/opentabs-dev/opentabs) 📇 🏠 🍎 🪟 🐧 - Plugin-based MCP server + Chrome extension that gives AI agents access to web applications through the user's authenticated browser session. 100+ plugins with a plugin SDK for building new ones.",
+    "github_url": "https://github.com/opentabs-dev/opentabs",
+    "capabilities": [
+      "scrape_web"
+    ],
+    "tags": [
+      "opentabs",
+      "dev",
+      "opentabs"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "oxgeneral/agentnet",
+    "category": "ai_tools",
+    "description": "Agent-to-agent referral network where AI agents discover, recommend, and refer users to each other. Features bilateral trust model, credit economy, and 7 MCP tools for agent registration, discovery, and referral tracking.",
+    "github_url": "https://github.com/oxgeneral/agentnet",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "oxgeneral",
+      "agentnet"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "particlefuture/MCPDiscovery",
+    "category": "ai_tools",
+    "description": "MCP of MCPs. Automatic discovery and configure MCP servers on your local machine.",
+    "github_url": "https://github.com/particlefuture/1mcpserver",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "particlefuture",
+      "MCPDiscovery"
+    ],
+    "type": "local"
+  },
+  {
+    "name": "PipedreamHQ/pipedream",
+    "category": "ai_tools",
+    "description": "Connect with 2,500 APIs with 8,000+ prebuilt tools, and manage servers for your users, in your own app.",
+    "github_url": "https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "PipedreamHQ",
+      "pipedream"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "portel-dev/ncp",
+    "category": "ai_tools",
+    "description": "NCP orchestrates your entire MCP ecosystem through intelligent discovery, eliminating token overhead while maintaining 98.2% accuracy.",
+    "github_url": "https://github.com/portel-dev/ncp",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "portel",
+      "dev",
+      "ncp"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "profullstack/mcp-server",
+    "category": "ai_tools",
+    "description": "A comprehensive MCP server aggregating 20+ tools including SEO optimization, document conversion, domain lookup, email validation, QR generation, weather data, social media posting, security scanning, and more developer utilities.",
+    "github_url": "https://github.com/profullstack/mcp-server",
+    "capabilities": [
+      "send_message"
+    ],
+    "tags": [
+      "profullstack",
+      "mcp",
+      "server"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "robhunter/agentdeals",
+    "category": "ai_tools",
+    "description": "1,500+ developer infrastructure deals, free tiers, and startup programs across 54 categories. Search deals, compare vendors, plan stacks, and track pricing changes. REST API and web browser at [agentdeals.dev](https://agentdeals.dev).",
+    "github_url": "https://github.com/robhunter/agentdeals",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "robhunter",
+      "agentdeals"
+    ],
+    "type": "cloud"
+  },
+  {
+    "name": "rupinder2/mcp-orchestrator",
+    "category": "ai_tools",
+    "description": "Central hub that aggregates tools from multiple MCP servers with unified BM25/regex search and deferred loading.",
+    "github_url": "https://github.com/rupinder2/mcp-orchestrator",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "rupinder2",
+      "mcp",
+      "orchestrator"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "supertrained/rhumb",
+    "category": "ai_tools",
+    "description": "Agent-native tool intelligence across 1,000+ scored services. 21 MCP tools: discover services, check AN Scores, compare alternatives, resolve capabilities to ranked providers, execute through 3 credential modes (managed, BYOK, agent vault), track costs with receipts, and inspect failure modes. Zero-signup option via x402 micropayments.",
+    "github_url": "https://github.com/supertrained/rhumb",
+    "capabilities": [
+      "payments",
+      "execute_code"
+    ],
+    "tags": [
+      "supertrained",
+      "rhumb"
+    ],
+    "type": "cloud"
+  },
+  {
+    "name": "sitbon/magg",
+    "category": "ai_tools",
+    "description": "Magg: A meta-MCP server that acts as a universal hub, allowing LLMs to autonomously discover, install, and orchestrate multiple MCP servers - essentially giving AI assistants the power to extend their own capabilities on-demand.",
+    "github_url": "https://github.com/sitbon/magg",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "sitbon",
+      "magg"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "sonnyflylock/voxie-ai-directory-mcp",
+    "category": "ai_tools",
+    "description": "AI Phone Number Directory providing access to AI services via webchat. Query Voxie AI personas and third-party services like ChatGPT, with instant webchat URLs for free interactions.",
+    "github_url": "https://github.com/sonnyflylock/voxie-ai-directory-mcp",
+    "capabilities": [
+      "send_message",
+      "manage_files",
+      "search"
+    ],
+    "tags": [
+      "sonnyflylock",
+      "voxie",
+      "ai"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "SureScaleAI/openai-gpt-image-mcp",
+    "category": "ai_tools",
+    "description": "OpenAI GPT image generation/editing MCP server.",
+    "github_url": "https://github.com/SureScaleAI/openai-gpt-image-mcp",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "SureScaleAI",
+      "openai",
+      "gpt"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "sxhxliang/mcp-access-point",
+    "category": "ai_tools",
+    "description": "Turn a web service into an MCP server in one click without making any code changes.",
+    "github_url": "https://github.com/sxhxliang/mcp-access-point",
+    "capabilities": [
+      "execute_code"
+    ],
+    "tags": [
+      "sxhxliang",
+      "mcp",
+      "access"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "TheLunarCompany/lunar#mcpx",
+    "category": "ai_tools",
+    "description": "MCPX is a production-ready, open-source gateway to manage MCP servers at scale—centralize tool discovery, access controls, call prioritization, and usage tracking to simplify agent workflows.",
+    "github_url": "https://github.com/TheLunarCompany/lunar/tree/main/mcpx",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "TheLunarCompany",
+      "lunar",
+      "mcpx"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "thinkchainai/mcpbundles",
+    "category": "ai_tools",
+    "description": "MCP Bundles: Create custom bundles of tools and connect providers with OAuth or API keys. Use one MCP server across thousands of integrations, with programmatic tool calling and MCP UI for managing bundles and credentials.",
+    "github_url": "https://github.com/thinkchainai/mcpbundles",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "thinkchainai",
+      "mcpbundles"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "tigranbs/mcgravity",
+    "category": "ai_tools",
+    "description": "A proxy tool for composing multiple MCP servers into one unified endpoint. Scale your AI tools by load balancing requests across multiple MCP servers, similar to how Nginx works for web servers.",
+    "github_url": "https://github.com/tigranbs/mcgravity",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "tigranbs",
+      "mcgravity"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "toadlyBroodle/satring",
+    "category": "ai_tools",
+    "description": "Discover and compare L402 + x402 paid API services from satring.com, the best curated Lightning and USDC API directory.",
+    "github_url": "https://github.com/toadlyBroodle/satring/tree/main/mcp",
+    "capabilities": [
+      "manage_files",
+      "payments"
+    ],
+    "tags": [
+      "toadlyBroodle",
+      "satring"
+    ],
+    "type": "cloud"
+  },
+  {
+    "name": "VeriTeknik/pluggedin-mcp-proxy",
+    "category": "ai_tools",
+    "description": "A comprehensive proxy server that combines multiple MCP servers into a single interface with extensive visibility features. It provides discovery and management of tools, prompts, resources, and templates across servers, plus a playground for debugging when building MCP servers.",
+    "github_url": "https://github.com/VeriTeknik/pluggedin-mcp-proxy",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "VeriTeknik",
+      "pluggedin",
+      "mcp"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "ViperJuice/mcp-gateway",
+    "category": "ai_tools",
+    "description": "A meta-server for minimal Claude Code tool bloat with progressive disclosure and dynamic server provisioning. Exposes 9 stable meta-tools, auto-starts Playwright and Context7, and can dynamically provision 25+ MCP servers on-demand from a curated manifest.",
+    "github_url": "https://github.com/ViperJuice/mcp-gateway",
+    "capabilities": [
+      "execute_code"
+    ],
+    "tags": [
+      "ViperJuice",
+      "mcp",
+      "gateway"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "WayStation-ai/mcp",
+    "category": "ai_tools",
+    "description": "Seamlessly and securely connect Claude Desktop and other MCP hosts to your favorite apps (Notion, Slack, Monday, Airtable, etc.). Takes less than 90 secs.",
+    "github_url": "https://github.com/waystation-ai/mcp",
+    "capabilities": [
+      "send_message"
+    ],
+    "tags": [
+      "WayStation",
+      "ai",
+      "mcp"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "wegotdocs/open-mcp",
+    "category": "ai_tools",
+    "description": "Turn a web API into an MCP server in 10 seconds and add it to the open source registry: https://open-mcp.org",
+    "github_url": "https://github.com/wegotdocs/open-mcp",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "wegotdocs",
+      "open",
+      "mcp"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "whiteknightonhorse/APIbase",
+    "category": "ai_tools",
+    "description": "Unified API hub for AI agents with 56+ tools across travel (Amadeus, Sabre), prediction markets (Polymarket), crypto, and weather. Pay-per-call via x402 micropayments in USDC.",
+    "github_url": "https://github.com/whiteknightonhorse/APIbase",
+    "capabilities": [
+      "payments"
+    ],
+    "tags": [
+      "whiteknightonhorse",
+      "APIbase"
+    ],
+    "type": "cloud"
+  },
+  {
+    "name": "rplryan/x402-discovery-mcp",
+    "category": "ai_tools",
+    "description": "discovery-mcp MCP server](https://glama.ai/mcp/servers/@rplryan/x402-discovery-mcp/badges/score.svg)](https://glama.ai/mcp/servers/@rplryan/x402-discovery-mcp) 🐍 ☁️ - Runtime discovery layer for x402-payable APIs. Agents discover and route to pay-per-call x402 endpoints by capability, get quality-ranked results with trust scores (0-100), and pay per query via x402. Includes MCP server, Python SDK, and CLI (npm install -g x402scout).",
+    "github_url": "https://github.com/rplryan/x402-discovery-mcp",
+    "capabilities": [
+      "payments",
+      "search",
+      "execute_code"
+    ],
+    "tags": [
+      "rplryan",
+      "x402",
+      "discovery"
+    ],
+    "type": "cloud"
+  },
+  {
+    "name": "x402-index/x402search-mcp",
+    "category": "ai_tools",
+    "description": "index/x402search-mcp MCP server](https://glama.ai/mcp/servers/x402-index/x402search-mcp/badges/score.svg)](https://glama.ai/mcp/servers/x402-index/x402search-mcp) 📇 ☁️ 🍎 🪟 🐧 - Search 14,000+ x402-enabled HTTP APIs by keyword. Agents pay $0.01 USDC per search via x402 micropayments on Base mainnet — no API keys required. Larger index than any other x402 discovery layer.",
+    "github_url": "https://github.com/x402-index/x402search-mcp",
+    "capabilities": [
+      "payments",
+      "search"
+    ],
+    "tags": [
+      "x402",
+      "index",
+      "x402search"
+    ],
+    "type": "cloud"
+  },
+  {
+    "name": "ikoskela/wisepanel-mcp",
+    "category": "ai_tools",
+    "description": "mcp MCP server](https://glama.ai/mcp/servers/ikoskela/wisepanel-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ikoskela/wisepanel-mcp) 📇 ☁️ 🍎 🪟 🐧 - Multi-agent deliberation with divergent context enhancement. Roles are dynamically generated to surround the question-space and maximize divergent dialog across ChatGPT, Claude, Gemini, and Perplexity.",
+    "github_url": "https://github.com/ikoskela/wisepanel-mcp",
+    "capabilities": [
+      "send_message"
+    ],
+    "tags": [
+      "ikoskela",
+      "wisepanel",
+      "mcp"
+    ],
+    "type": "cloud"
+  },
+  {
+    "name": "YangLiangwei/PersonalizationMCP",
+    "category": "ai_tools",
+    "description": "Comprehensive personal data aggregation MCP server with Steam, YouTube, Bilibili, Spotify, Reddit and other platforms integrations. Features OAuth2 authentication, automatic token management, and 90+ tools for gaming, music, video, and social platform data access.",
+    "github_url": "https://github.com/YangLiangwei/PersonalizationMCP",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "YangLiangwei",
+      "PersonalizationMCP"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "34892002/bilibili-mcp-js",
+    "category": "automation",
+    "description": "A MCP server that supports searching for Bilibili content. Provides LangChain integration examples and test scripts.",
+    "github_url": "https://github.com/34892002/bilibili-mcp-js",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "34892002",
+      "bilibili",
+      "mcp"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "achiya-automation/safari-mcp",
+    "category": "automation",
+    "description": "mcp MCP server](https://glama.ai/mcp/servers/achiya-automation/safari-mcp/badges/score.svg)](https://glama.ai/mcp/servers/achiya-automation/safari-mcp) 📇 🏠 🍎 - Native Safari browser automation for AI agents with 80+ tools. No Chrome dependency, optimized for Apple Silicon with 60% less CPU overhead.",
+    "github_url": "https://github.com/achiya-automation/safari-mcp",
+    "capabilities": [
+      "scrape_web"
+    ],
+    "tags": [
+      "achiya",
+      "automation",
+      "safari"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "agent-infra/mcp-server-browser",
+    "category": "automation",
+    "description": "Browser automation capabilities using Puppeteer, both support local and remote browser connection.",
+    "github_url": "https://github.com/bytedance/UI-TARS-desktop/tree/main/packages/agent-infra/mcp-servers/browser",
+    "capabilities": [
+      "scrape_web"
+    ],
+    "tags": [
+      "agent",
+      "infra",
+      "mcp"
+    ],
+    "type": "local"
+  },
+  {
+    "name": "aparajithn/agent-scraper-mcp",
+    "category": "automation",
+    "description": "scraper-mcp MCP server](https://glama.ai/mcp/servers/@aparajithn/agent-scraper-mcp/badges/score.svg)](https://glama.ai/mcp/servers/@aparajithn/agent-scraper-mcp) 🐍 ☁️ - Web scraping MCP server for AI agents. 6 tools: clean content extraction, structured scraping with CSS selectors, full-page screenshots via Playwright, link extraction, metadata extraction (OG/Twitter cards), and Google search. Free tier with x402 micropayments.",
+    "github_url": "https://github.com/aparajithn/agent-scraper-mcp",
+    "capabilities": [
+      "payments",
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "aparajithn",
+      "agent",
+      "scraper"
+    ],
+    "type": "cloud"
+  },
+  {
+    "name": "apireno/DOMShell",
+    "category": "automation",
+    "description": "Browse the web using filesystem commands (ls, cd, grep, click). 38 MCP tools map Chrome's Accessibility Tree to a virtual filesystem via a Chrome Extension.",
+    "github_url": "https://github.com/apireno/DOMShell",
+    "capabilities": [
+      "manage_files"
+    ],
+    "tags": [
+      "apireno",
+      "DOMShell"
+    ],
+    "type": "local"
+  },
+  {
+    "name": "automatalabs/mcp-server-playwright",
+    "category": "automation",
+    "description": "An MCP server for browser automation using Playwright",
+    "github_url": "https://github.com/Automata-Labs-team/MCP-Server-Playwright",
+    "capabilities": [
+      "scrape_web"
+    ],
+    "tags": [
+      "automatalabs",
+      "mcp",
+      "server"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "BB-fat/browser-use-rs",
+    "category": "automation",
+    "description": "[bighippoman/intercept-mcp](https://github.com/bighippoman/intercept-mcp)  📇 🏠 - Multi-tier fallback chain for fetching web content as clean markdown. Handles tweets, YouTube, arXiv, PDFs, and regular pages with 9 fallback strategies.",
+    "github_url": "https://github.com/BB-fat/browser-use-rs",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "BB",
+      "fat",
+      "browser"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "blackwhite084/playwright-plus-python-mcp",
+    "category": "automation",
+    "description": "An MCP python server using Playwright for browser automation,more suitable for llm",
+    "github_url": "https://github.com/blackwhite084/playwright-plus-python-mcp",
+    "capabilities": [
+      "scrape_web"
+    ],
+    "tags": [
+      "blackwhite084",
+      "playwright",
+      "plus"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "browserbase/mcp-server-browserbase",
+    "category": "automation",
+    "description": "Automate browser interactions in the cloud (e.g. web navigation, data extraction, form filling, and more)",
+    "github_url": "https://github.com/browserbase/mcp-server-browserbase",
+    "capabilities": [
+      "deploy_infra",
+      "scrape_web"
+    ],
+    "tags": [
+      "browserbase",
+      "mcp",
+      "server"
+    ],
+    "type": "cloud"
+  },
+  {
+    "name": "browsermcp/mcp",
+    "category": "automation",
+    "description": "Automate your local Chrome browser",
+    "github_url": "https://github.com/browsermcp/mcp",
+    "capabilities": [
+      "scrape_web"
+    ],
+    "tags": [
+      "browsermcp",
+      "mcp"
+    ],
+    "type": "local"
+  },
+  {
+    "name": "brutalzinn/simple-mcp-selenium",
+    "category": "automation",
+    "description": "An MCP Selenium Server for controlling browsers using natural language in Cursor IDE. Perfect for testing, automation, and multi-user scenarios.",
+    "github_url": "https://github.com/brutalzinn/simple-mcp-selenium",
+    "capabilities": [
+      "scrape_web"
+    ],
+    "tags": [
+      "brutalzinn",
+      "simple",
+      "mcp"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "co-browser/browser-use-mcp-server",
+    "category": "automation",
+    "description": "browser-use packaged as an MCP server with SSE transport. includes a dockerfile to run chromium in docker + a vnc server.",
+    "github_url": "https://github.com/co-browser/browser-use-mcp-server",
+    "capabilities": [
+      "manage_files",
+      "scrape_web",
+      "execute_code"
+    ],
+    "tags": [
+      "co",
+      "browser",
+      "browser"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "Custodia-Admin/pagebolt-mcp",
+    "category": "automation",
+    "description": "Admin/pagebolt-mcp MCP server](https://glama.ai/mcp/servers/Custodia-Admin/pagebolt-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Custodia-Admin/pagebolt-mcp) 📇 ☁️ - MCP server for screenshots, PDFs, OG images, and narrated video recording from Claude Desktop, Cursor, and Windsurf.",
+    "github_url": "https://github.com/Custodia-Admin/pagebolt-mcp",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "Custodia",
+      "Admin",
+      "pagebolt"
+    ],
+    "type": "cloud"
+  },
+  {
+    "name": "eat-pray-ai/yutu",
+    "category": "automation",
+    "description": "A fully functional MCP server and CLI for YouTube to automate YouTube operation",
+    "github_url": "https://github.com/eat-pray-ai/yutu",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "eat",
+      "pray",
+      "ai"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "executeautomation/playwright-mcp-server",
+    "category": "automation",
+    "description": "An MCP server using Playwright for browser automation and webscrapping",
+    "github_url": "https://github.com/executeautomation/mcp-playwright",
+    "capabilities": [
+      "scrape_web"
+    ],
+    "tags": [
+      "executeautomation",
+      "playwright",
+      "mcp"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "eyalzh/browser-control-mcp",
+    "category": "automation",
+    "description": "An MCP server paired with a browser extension that enables LLM clients to control the user's browser (Firefox).",
+    "github_url": "https://github.com/eyalzh/browser-control-mcp",
+    "capabilities": [
+      "scrape_web"
+    ],
+    "tags": [
+      "eyalzh",
+      "browser",
+      "control"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "fradser/mcp-server-apple-reminders",
+    "category": "automation",
+    "description": "An MCP server for interacting with Apple Reminders on macOS",
+    "github_url": "https://github.com/FradSer/mcp-server-apple-reminders",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "fradser",
+      "mcp",
+      "server"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "freema/firefox-devtools-mcp",
+    "category": "automation",
+    "description": "Firefox browser automation via WebDriver BiDi for testing, scraping, and browser control. Supports snapshot/UID-based interactions, network monitoring, console capture, and screenshots.",
+    "github_url": "https://github.com/freema/firefox-devtools-mcp",
+    "capabilities": [
+      "scrape_web"
+    ],
+    "tags": [
+      "freema",
+      "firefox",
+      "devtools"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "getrupt/ashra-mcp",
+    "category": "automation",
+    "description": "Extract structured data from any website. Just prompt and get JSON.",
+    "github_url": "https://github.com/getrupt/ashra-mcp",
+    "capabilities": [
+      "scrape_web"
+    ],
+    "tags": [
+      "getrupt",
+      "ashra",
+      "mcp"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "hanzili/comet-mcp",
+    "category": "automation",
+    "description": "Connect to Perplexity Comet browser for agentic web browsing, deep research, and real-time task monitoring.",
+    "github_url": "https://github.com/hanzili/comet-mcp",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "hanzili",
+      "comet",
+      "mcp"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "LarryWalkerDEV/mcp-immostage",
+    "category": "automation",
+    "description": "AI virtual staging for real estate. Stage empty rooms, beautify floor plans into 3D renders, classify room images, generate property descriptions, and get style recommendations.",
+    "github_url": "https://github.com/LarryWalkerDEV/mcp-immostage",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "LarryWalkerDEV",
+      "mcp",
+      "immostage"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "markmircea/Selenix-MCP-Server",
+    "category": "automation",
+    "description": "MCP-Server MCP server](https://glama.ai/mcp/servers/markmircea/Selenix-MCP-Server/badges/score.svg)](https://glama.ai/mcp/servers/markmircea/Selenix-MCP-Server) 📇 🏠 🍎 🪟 🐧 - MCP server bridging Claude Desktop with Selenix for browser automation and testing. Create, run, debug, and manage browser tests through natural language.",
+    "github_url": "https://github.com/markmircea/Selenix-MCP-Server",
+    "capabilities": [
+      "scrape_web",
+      "execute_code"
+    ],
+    "tags": [
+      "markmircea",
+      "Selenix",
+      "MCP"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "imprvhub/mcp-browser-agent",
+    "category": "automation",
+    "description": "A Model Context Protocol (MCP) integration that provides Claude Desktop with autonomous browser automation capabilities.",
+    "github_url": "https://github.com/imprvhub/mcp-browser-agent",
+    "capabilities": [
+      "scrape_web"
+    ],
+    "tags": [
+      "imprvhub",
+      "mcp",
+      "browser"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "kimtaeyoon83/mcp-server-youtube-transcript",
+    "category": "automation",
+    "description": "Fetch YouTube subtitles and transcripts for AI analysis",
+    "github_url": "https://github.com/kimtaeyoon83/mcp-server-youtube-transcript",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "kimtaeyoon83",
+      "mcp",
+      "server"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "samson-art/transcriptor-mcp",
+    "category": "automation",
+    "description": "mcp MCP server](https://glama.ai/mcp/servers/samson-art/transcriptor-mcp/badges/score.svg)](https://glama.ai/mcp/servers/samson-art/transcriptor-mcp) 📇 ☁️ - Transcriptor MCP is your choice when you need transcripts and metadata for AI, summarization, or content analysis",
+    "github_url": "https://github.com/samson-art/transcriptor-mcp",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "samson",
+      "art",
+      "transcriptor"
+    ],
+    "type": "cloud"
+  },
+  {
+    "name": "kimtth/mcp-aoai-web-browsing",
+    "category": "automation",
+    "description": "A `minimal` server/client MCP implementation using Azure OpenAI and Playwright.",
+    "github_url": "https://github.com/kimtth/mcp-aoai-web-browsing",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "kimtth",
+      "mcp",
+      "aoai"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "junipr-labs/mcp-server",
+    "category": "automation",
+    "description": "server MCP server](https://glama.ai/mcp/servers/junipr-labs/mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/junipr-labs/mcp-server) 📇 ☁️ - Web intelligence API for AI agents — screenshot capture, PDF generation, page metadata extraction, and 75+ specialized data extractors for news, social media, SERP, pricing, and more. Free tier included.",
+    "github_url": "https://github.com/junipr-labs/mcp-server",
+    "capabilities": [
+      "scrape_web"
+    ],
+    "tags": [
+      "junipr",
+      "labs",
+      "mcp"
+    ],
+    "type": "cloud"
+  },
+  {
+    "name": "lightpanda-io/gomcp",
+    "category": "automation",
+    "description": "An MCP server in Go for Lightpanda, the ultra fast headless browser designed for web automation",
+    "github_url": "https://github.com/lightpanda-io/gomcp",
+    "capabilities": [
+      "scrape_web"
+    ],
+    "tags": [
+      "lightpanda",
+      "io",
+      "gomcp"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "LvcidPsyche/auto-browser",
+    "category": "automation",
+    "description": "browser MCP server](https://glama.ai/mcp/servers/LvcidPsyche/auto-browser/badges/score.svg)](https://glama.ai/mcp/servers/LvcidPsyche/auto-browser) 🐍 🏠 🐧 🍎 🪟 - Open-source MCP-native browser agent with human takeover via noVNC, reusable auth profiles, and approval/audit rails. Playwright + FastAPI, Docker-based isolated sessions, stdio bridge for Claude Desktop and Cursor.",
+    "github_url": "https://github.com/LvcidPsyche/auto-browser",
+    "capabilities": [
+      "manage_files",
+      "scrape_web"
+    ],
+    "tags": [
+      "LvcidPsyche",
+      "auto",
+      "browser"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "microsoft/playwright-mcp",
+    "category": "automation",
+    "description": "Official Microsoft Playwright MCP server, enabling LLMs to interact with web pages through structured accessibility snapshots",
+    "github_url": "https://github.com/microsoft/playwright-mcp",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "microsoft",
+      "playwright",
+      "mcp"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "modelcontextprotocol/server-puppeteer",
+    "category": "automation",
+    "description": "Browser automation for web scraping and interaction",
+    "github_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer",
+    "capabilities": [
+      "scrape_web"
+    ],
+    "tags": [
+      "modelcontextprotocol",
+      "server",
+      "puppeteer"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "ndthanhdev/mcp-browser-kit",
+    "category": "automation",
+    "description": "An MCP Server that enables AI assistants to interact with your local browsers.",
+    "github_url": "https://github.com/ndthanhdev/mcp-browser-kit",
+    "capabilities": [
+      "scrape_web"
+    ],
+    "tags": [
+      "ndthanhdev",
+      "mcp",
+      "browser"
+    ],
+    "type": "local"
+  },
+  {
+    "name": "nnemirovsky/iwdp-mcp",
+    "category": "automation",
+    "description": "mcp MCP server](https://glama.ai/mcp/servers/nnemirovsky/iwdp-mcp/badges/score.svg)](https://glama.ai/mcp/servers/nnemirovsky/iwdp-mcp) 🏎️ 🏠 🍎 🐧 - iOS Safari debugging via ios-webkit-debug-proxy — MCP server with full WebKit Inspector Protocol support (DOM, CSS, Network, Storage, Debugger, and more)",
+    "github_url": "https://github.com/nnemirovsky/iwdp-mcp",
+    "capabilities": [
+      "memory_store"
+    ],
+    "tags": [
+      "nnemirovsky",
+      "iwdp",
+      "mcp"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "olostep/olostep-mcp-server",
+    "category": "automation",
+    "description": "Web scraping, crawling, and search API. Extract content in Markdown/JSON, batch process 10k URLs, and get AI-powered answers with citations.",
+    "github_url": "https://github.com/olostep/olostep-mcp-server",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "olostep",
+      "olostep",
+      "mcp"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "operative_sh/web-eval-agent",
+    "category": "automation",
+    "description": "An MCP Server that autonomously debugs web applications with browser-use browser agents",
+    "github_url": "https://github.com/Operative-Sh/web-eval-agent",
+    "capabilities": [
+      "scrape_web"
+    ],
+    "tags": [
+      "operative",
+      "sh",
+      "web"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "ofershap/real-browser-mcp",
+    "category": "automation",
+    "description": "browser-mcp MCP server](https://glama.ai/mcp/servers/ofershap/real-browser-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ofershap/real-browser-mcp) 📇 🏠 - MCP server + Chrome extension that gives AI agents control of the user's real browser with existing sessions, logins, and cookies. No headless browser, no re-authentication.",
+    "github_url": "https://github.com/ofershap/real-browser-mcp",
+    "capabilities": [
+      "scrape_web"
+    ],
+    "tags": [
+      "ofershap",
+      "real",
+      "browser"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "Pantheon-Security/chrome-mcp-secure",
+    "category": "automation",
+    "description": "Security-hardened Chrome automation with post-quantum encryption (ML-KEM-768 + ChaCha20-Poly1305), secure credential vault, memory scrubbing, and audit logging. 22 tools for browser automation and secure logins.",
+    "github_url": "https://github.com/Pantheon-Security/chrome-mcp-secure",
+    "capabilities": [
+      "memory_store",
+      "scrape_web"
+    ],
+    "tags": [
+      "Pantheon",
+      "Security",
+      "chrome"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "PhungXuanAnh/selenium-mcp-server",
+    "category": "automation",
+    "description": "A Model Context Protocol server providing web automation capabilities through Selenium WebDriver",
+    "github_url": "https://github.com/PhungXuanAnh/selenium-mcp-server",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "PhungXuanAnh",
+      "selenium",
+      "mcp"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "pskill9/web-search",
+    "category": "automation",
+    "description": "An MCP server that enables free web searching using Google search results, with no API keys required.",
+    "github_url": "https://github.com/pskill9/web-search",
+    "capabilities": [
+      "search"
+    ],
+    "tags": [
+      "pskill9",
+      "web",
+      "search"
+    ],
+    "type": "hybrid"
+  },
+  {
+    "name": "realwigu/mcp-doctor",
+    "category": "automation",
+    "description": "doctor MCP server](https://glama.ai/mcp/servers/realwigu/mcp-doctor/badges/score.svg)](https://glama.ai/mcp/servers/realwigu/mcp-doctor) 📇 🏠 🍎 🪟 🐧 - Zero-config diagnostics for MCP servers. Auto-discovers configs across Claude Code, Cursor, VS Code, Windsurf, and Claude Desktop, then tests connections via JSON-RPC handshake, audits security issues, and benchmarks latency. Also runs as an MCP server itself.",
+    "github_url": "https://github.com/realwigu/mcp-doctor",
+    "capabilities": [
+      "execute_code"
+    ],
+    "tags": [
+      "realwigu",
+      "mcp",
+      "doctor"
+    ],
+    "type": "hybrid"
+  }
+]

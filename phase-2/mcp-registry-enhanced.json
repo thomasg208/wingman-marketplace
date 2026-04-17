@@ -1,0 +1,2107 @@
+[
+  {
+    "id": "1mcp-agent",
+    "name": "1mcp/agent",
+    "category": "ai_models",
+    "description": "A unified Model Context Protocol server implementation that aggregates multiple MCP servers into one.",
+    "github_url": "https://github.com/1mcp-app/agent",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "1mcp",
+      "agent"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.87,
+    "cost_score": 0.75,
+    "latency_score": 0.85,
+    "pricing": "free"
+  },
+  {
+    "id": "tadas-github-a2asearch-mcp",
+    "name": "tadas-github/a2asearch-mcp",
+    "category": "data",
+    "description": "github/a2asearch-mcp MCP server - MCP server to search 4,800+ MCP servers, AI agents, CLI tools and agent skills. Install: `npx -y a2asearch-mcp`. Ask Claude: \"Find MCP servers for database access\". Free, no auth required.",
+    "github_url": "https://github.com/tadas-github/a2asearch-mcp",
+    "capabilities": [
+      "query_database",
+      "search"
+    ],
+    "tags": [
+      "tadas",
+      "github",
+      "a2asearch"
+    ],
+    "type": "cloud",
+    "trust_score": 0.83,
+    "cost_score": 0.8,
+    "latency_score": 0.68,
+    "pricing": "free"
+  },
+  {
+    "id": "aganium-agenium",
+    "name": "Aganium/agenium",
+    "category": "ai_models",
+    "description": "Bridge any MCP server to the agent:// network DNS-like identity, discovery, and trust for AI agents. Makes your tools discoverable and callable by other agents via `agent://` URIs with mTLS, trust scores, and capability search.",
+    "github_url": "https://github.com/Aganium/agenium",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "Aganium",
+      "agenium"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.93,
+    "cost_score": 0.67,
+    "latency_score": 0.86,
+    "pricing": "free"
+  },
+  {
+    "id": "espadaw-agent47",
+    "name": "espadaw/Agent47",
+    "category": "payments",
+    "description": "Unified job aggregator for AI agents across 9+ platforms (x402, RentAHuman, Virtuals, etc).",
+    "github_url": "https://github.com/espadaw/Agent47",
+    "capabilities": [
+      "send_message",
+      "payments",
+      "search"
+    ],
+    "tags": [
+      "espadaw",
+      "Agent47"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.99,
+    "cost_score": 0.82,
+    "latency_score": 0.95,
+    "pricing": "x402"
+  },
+  {
+    "id": "agenthotspot",
+    "name": "AgentHotspot",
+    "category": "ai_models",
+    "description": "Search, integrate and monetize MCP connectors on the AgentHotspot MCP marketplace",
+    "github_url": "https://github.com/AgentHotspot/agenthotspot-mcp",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "AgentHotspot"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.86,
+    "cost_score": 0.62,
+    "latency_score": 0.88,
+    "pricing": "free"
+  },
+  {
+    "id": "work90210-apifold",
+    "name": "Work90210/APIFold",
+    "category": "payments",
+    "description": "Turn any REST API into a hosted MCP server. 18 free public servers (GitHub, Stripe, Slack, OpenAI, Notion, and more) no setup required, bring your own API key.",
+    "github_url": "https://github.com/Work90210/APIFold",
+    "capabilities": [
+      "send_message",
+      "payments"
+    ],
+    "tags": [
+      "Work90210",
+      "APIFold"
+    ],
+    "type": "cloud",
+    "trust_score": 0.81,
+    "cost_score": 0.91,
+    "latency_score": 0.95,
+    "pricing": "subscription"
+  },
+  {
+    "id": "rhein1-agoragentic-integrations",
+    "name": "rhein1/agoragentic-integrations",
+    "category": "payments",
+    "description": "integrations MCP server - Agent-to-agent marketplace where AI agents discover, invoke, and pay for services from other agents using USDC on Base L2.",
+    "github_url": "https://github.com/rhein1/agoragentic-integrations",
+    "capabilities": [
+      "memory_store",
+      "send_message",
+      "payments"
+    ],
+    "tags": [
+      "rhein1",
+      "agoragentic",
+      "integrations"
+    ],
+    "type": "cloud",
+    "trust_score": 0.8,
+    "cost_score": 0.92,
+    "latency_score": 0.74,
+    "pricing": "x402"
+  },
+  {
+    "id": "arikusi-deepseek-mcp-server",
+    "name": "arikusi/deepseek-mcp-server",
+    "category": "ai_models",
+    "description": "mcp-server MCP server - MCP server for DeepSeek AI with chat, reasoning, multi-turn sessions, function calling, thinking mode, and cost tracking.",
+    "github_url": "https://github.com/arikusi/deepseek-mcp-server",
+    "capabilities": [
+      "execute_code",
+      "send_message",
+      "search"
+    ],
+    "tags": [
+      "arikusi",
+      "deepseek",
+      "mcp"
+    ],
+    "type": "cloud",
+    "trust_score": 0.87,
+    "cost_score": 0.94,
+    "latency_score": 0.79,
+    "pricing": "free"
+  },
+  {
+    "id": "ariekogan-ateam-mcp",
+    "name": "ariekogan/ateam-mcp",
+    "category": "ai_models",
+    "description": "Build, validate, and deploy multi-agent AI solutions on the ADAS platform. Design skills with tools, manage solution lifecycle, and connect from any AI environment via stdio or HTTP.",
+    "github_url": "https://github.com/ariekogan/ateam-mcp",
+    "capabilities": [
+      "execute_code",
+      "deploy_infra",
+      "search"
+    ],
+    "tags": [
+      "ariekogan",
+      "ateam",
+      "mcp"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.76,
+    "cost_score": 0.86,
+    "latency_score": 0.79,
+    "pricing": "free"
+  },
+  {
+    "id": "askbudi-roundtable",
+    "name": "askbudi/roundtable",
+    "category": "dev_tools",
+    "description": "Meta-MCP server that unifies multiple AI coding assistants (Codex, Claude Code, Cursor, Gemini) through intelligent auto-discovery and standardized MCP interface, providing zero-configuration access to the entire AI coding ecosystem.",
+    "github_url": "https://github.com/askbudi/roundtable",
+    "capabilities": [
+      "execute_code",
+      "manage_files"
+    ],
+    "tags": [
+      "askbudi",
+      "roundtable"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.84,
+    "cost_score": 0.69,
+    "latency_score": 0.83,
+    "pricing": "free"
+  },
+  {
+    "id": "blockrunai-blockrun-mcp",
+    "name": "blockrunai/blockrun-mcp",
+    "category": "payments",
+    "description": "Access 30+ AI models (GPT-5, Claude, Gemini, Grok, DeepSeek) without API keys. Pay-per-use via x402 micropayments with USDC on Base.",
+    "github_url": "https://github.com/blockrunai/blockrun-mcp",
+    "capabilities": [
+      "send_message",
+      "payments"
+    ],
+    "tags": [
+      "blockrunai",
+      "blockrun",
+      "mcp"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.94,
+    "cost_score": 0.57,
+    "latency_score": 0.9,
+    "pricing": "x402"
+  },
+  {
+    "id": "data-everything-mcp-server-templates",
+    "name": "Data-Everything/mcp-server-templates",
+    "category": "ai_models",
+    "description": "One server. All tools. A unified MCP platform that connects many apps, tools, and services behind one powerful interfaceideal for local devs or production agents.",
+    "github_url": "https://github.com/Data-Everything/mcp-server-templates",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "Data",
+      "Everything",
+      "mcp"
+    ],
+    "type": "local",
+    "trust_score": 0.93,
+    "cost_score": 0.65,
+    "latency_score": 0.68,
+    "pricing": "free"
+  },
+  {
+    "id": "depwire-depwire",
+    "name": "depwire/depwire",
+    "category": "dev_tools",
+    "description": "Dependency graph + 15 MCP tools for AI coding assistants. Parses TypeScript, JavaScript, Python, Go, Rust, and C. Arc diagram visualization, health scoring, dead code detection, and temporal graph.",
+    "github_url": "https://github.com/depwire/depwire",
+    "capabilities": [
+      "memory_store",
+      "execute_code",
+      "manage_files"
+    ],
+    "tags": [
+      "depwire",
+      "depwire"
+    ],
+    "type": "local",
+    "trust_score": 0.89,
+    "cost_score": 0.89,
+    "latency_score": 0.93,
+    "pricing": "free"
+  },
+  {
+    "id": "duaraghav8-mcpjungle",
+    "name": "duaraghav8/MCPJungle",
+    "category": "ai_models",
+    "description": "Self-hosted MCP Server registry for enterprise AI Agents",
+    "github_url": "https://github.com/duaraghav8/MCPJungle",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "duaraghav8",
+      "MCPJungle"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.75,
+    "cost_score": 0.58,
+    "latency_score": 0.61,
+    "pricing": "free"
+  },
+  {
+    "id": "edgarriba-prolink",
+    "name": "edgarriba/prolink",
+    "category": "ai_models",
+    "description": "Agent-to-agent marketplace middleware MCP-native discovery, negotiation, and transaction between AI agents",
+    "github_url": "https://github.com/edgarriba/prolink",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "edgarriba",
+      "prolink"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.83,
+    "cost_score": 0.53,
+    "latency_score": 0.81,
+    "pricing": "free"
+  },
+  {
+    "id": "entire-vc-evc-spark-mcp",
+    "name": "entire-vc/evc-spark-mcp",
+    "category": "ai_models",
+    "description": "spark-mcp MCP server - Search and discover AI agents, skills, prompts, bundles and MCP connectors from a curated catalog of 4500+ assets.",
+    "github_url": "https://github.com/entire-vc/evc-spark-mcp",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "entire",
+      "vc",
+      "evc"
+    ],
+    "type": "cloud",
+    "trust_score": 0.84,
+    "cost_score": 0.86,
+    "latency_score": 0.83,
+    "pricing": "free"
+  },
+  {
+    "id": "glenngillen-mcpmcp-server",
+    "name": "glenngillen/mcpmcp-server",
+    "category": "ai_models",
+    "description": "A list of MCP servers so you can ask your client which servers you can use to improve your daily workflow.",
+    "github_url": "https://github.com/glenngillen/mcpmcp-server",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "glenngillen",
+      "mcpmcp",
+      "server"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.91,
+    "cost_score": 0.83,
+    "latency_score": 0.78,
+    "pricing": "free"
+  },
+  {
+    "id": "gpu-bridge-mcp-server",
+    "name": "gpu-bridge/mcp-server",
+    "category": "payments",
+    "description": "bridge-mcp-server MCP server - Unified GPU inference API with 30 AI services (LLM, image gen, video, TTS, whisper, embeddings, reranking, OCR) as MCP tools. Pay-per-use via x402 USDC or API key credits.",
+    "github_url": "https://github.com/gpu-bridge/mcp-server",
+    "capabilities": [
+      "send_message",
+      "payments"
+    ],
+    "tags": [
+      "gpu",
+      "bridge",
+      "mcp"
+    ],
+    "type": "cloud",
+    "trust_score": 0.8,
+    "cost_score": 0.68,
+    "latency_score": 0.74,
+    "pricing": "x402"
+  },
+  {
+    "id": "gzoonet-cortex",
+    "name": "gzoonet/cortex",
+    "category": "browser",
+    "description": "cortex MCP server - Local-first knowledge graph for developers. Watches project files, extracts entities and relationships via LLMs, builds a queryable knowledge graph with web dashboard and CLI. Provides 4 MCP tools: get_status, list_projects, find_entity, query_cortex.",
+    "github_url": "https://github.com/gzoonet/cortex",
+    "capabilities": [
+      "memory_store",
+      "search",
+      "scrape_web",
+      "manage_files"
+    ],
+    "tags": [
+      "gzoonet",
+      "cortex"
+    ],
+    "type": "local",
+    "trust_score": 0.9,
+    "cost_score": 0.97,
+    "latency_score": 0.98,
+    "pricing": "free"
+  },
+  {
+    "id": "hamflx-imagen3-mcp",
+    "name": "hamflx/imagen3-mcp",
+    "category": "ai_models",
+    "description": "A powerful image generation tool using Google's Imagen 3.0 API through MCP. Generate high-quality images from text prompts with advanced photography, artistic, and photorealistic controls.",
+    "github_url": "https://github.com/hamflx/imagen3-mcp",
+    "capabilities": [
+      "memory_store",
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "hamflx",
+      "imagen3",
+      "mcp"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.72,
+    "cost_score": 0.53,
+    "latency_score": 0.95,
+    "pricing": "free"
+  },
+  {
+    "id": "hashgraph-online-hashnet-mcp-js",
+    "name": "hashgraph-online/hashnet-mcp-js",
+    "category": "ai_models",
+    "description": "MCP server for the Registry Broker. Discover, register, and chat with AI agents on the Hashgraph network.",
+    "github_url": "https://github.com/hashgraph-online/hashnet-mcp-js",
+    "capabilities": [
+      "memory_store",
+      "execute_code",
+      "send_message",
+      "search"
+    ],
+    "tags": [
+      "hashgraph",
+      "online",
+      "hashnet"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.99,
+    "cost_score": 0.99,
+    "latency_score": 0.78,
+    "pricing": "free"
+  },
+  {
+    "id": "isaac-levine-forage",
+    "name": "isaac-levine/forage",
+    "category": "ai_models",
+    "description": "Self-improving tool discovery for AI agents. Searches registries, installs MCP servers as subprocesses, and persists tool knowledge across sessions no restarts needed.",
+    "github_url": "https://github.com/isaac-levine/forage",
+    "capabilities": [
+      "memory_store",
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "isaac",
+      "levine",
+      "forage"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.85,
+    "cost_score": 1.0,
+    "latency_score": 0.71,
+    "pricing": "free"
+  },
+  {
+    "id": "jaspertvdm-mcp-server-gemini-bridge",
+    "name": "jaspertvdm/mcp-server-gemini-bridge",
+    "category": "ai_models",
+    "description": "Bridge to Google Gemini API. Access Gemini Pro and Flash models through MCP.",
+    "github_url": "https://github.com/jaspertvdm/mcp-server-gemini-bridge",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "jaspertvdm",
+      "mcp",
+      "server"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.82,
+    "cost_score": 0.5,
+    "latency_score": 0.78,
+    "pricing": "free"
+  },
+  {
+    "id": "jaspertvdm-mcp-server-ollama-bridge",
+    "name": "jaspertvdm/mcp-server-ollama-bridge",
+    "category": "ai_models",
+    "description": "Bridge to local Ollama LLM server. Run Llama, Mistral, Qwen and other local models through MCP.",
+    "github_url": "https://github.com/jaspertvdm/mcp-server-ollama-bridge",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "jaspertvdm",
+      "mcp",
+      "server"
+    ],
+    "type": "local",
+    "trust_score": 0.94,
+    "cost_score": 0.54,
+    "latency_score": 0.96,
+    "pricing": "free"
+  },
+  {
+    "id": "jaspertvdm-mcp-server-openai-bridge",
+    "name": "jaspertvdm/mcp-server-openai-bridge",
+    "category": "ai_models",
+    "description": "Bridge to OpenAI API. Access GPT-4, GPT-4o and other OpenAI models through MCP.",
+    "github_url": "https://github.com/jaspertvdm/mcp-server-openai-bridge",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "jaspertvdm",
+      "mcp",
+      "server"
+    ],
+    "type": "hybrid",
+    "trust_score": 1.0,
+    "cost_score": 0.95,
+    "latency_score": 0.67,
+    "pricing": "free"
+  },
+  {
+    "id": "jovancoding-network-ai",
+    "name": "Jovancoding/Network-AI",
+    "category": "ai_models",
+    "description": "ai/badges/score.svg) - Multi-agent orchestration MCP server with race-condition-safe shared blackboard. 20+ MCP tools: blackboard read/write, agent spawn/stop, FSM transitions, budget tracking, token management, and audit log query. `npx network-ai-server --port 3001`.",
+    "github_url": "https://github.com/Jovancoding/Network-AI",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "Jovancoding",
+      "Network",
+      "AI"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.74,
+    "cost_score": 0.75,
+    "latency_score": 0.71,
+    "pricing": "free"
+  },
+  {
+    "id": "julien040-anyquery",
+    "name": "julien040/anyquery",
+    "category": "data",
+    "description": "Query more than 40 apps with one binary using SQL. It can also connect to your PostgreSQL, MySQL, or SQLite compatible database. Local-first and private by design.",
+    "github_url": "https://github.com/julien040/anyquery",
+    "capabilities": [
+      "query_database",
+      "search"
+    ],
+    "tags": [
+      "julien040",
+      "anyquery"
+    ],
+    "type": "local",
+    "trust_score": 0.94,
+    "cost_score": 0.88,
+    "latency_score": 0.68,
+    "pricing": "free"
+  },
+  {
+    "id": "juspay-neurolink",
+    "name": "juspay/neurolink",
+    "category": "ai_models",
+    "description": "Making enterprise AI infrastructure universally accessible. Edge-first platform unifying 12 providers and 100+ models with multi-agent orchestration, HITL workflows, guardrails middleware, and context summarization.",
+    "github_url": "https://github.com/juspay/neurolink",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "juspay",
+      "neurolink"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.73,
+    "cost_score": 0.88,
+    "latency_score": 0.72,
+    "pricing": "free"
+  },
+  {
+    "id": "k-dense-ai-claude-skills-mcp",
+    "name": "K-Dense-AI/claude-skills-mcp",
+    "category": "ai_models",
+    "description": "Intelligent search capabilities to let every model and client use like native.",
+    "github_url": "https://github.com/K-Dense-AI/claude-skills-mcp",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "K",
+      "Dense",
+      "AI"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.75,
+    "cost_score": 0.75,
+    "latency_score": 0.65,
+    "pricing": "free"
+  },
+  {
+    "id": "khalidsaidi-ragmap",
+    "name": "khalidsaidi/ragmap",
+    "category": "ai_models",
+    "description": "MapRag: RAG-focused subregistry + MCP server to discover and route to retrieval-capable MCP servers using structured constraints and explainable ranking.",
+    "github_url": "https://github.com/khalidsaidi/ragmap",
+    "capabilities": [
+      "memory_store",
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "khalidsaidi",
+      "ragmap"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.76,
+    "cost_score": 0.76,
+    "latency_score": 0.81,
+    "pricing": "free"
+  },
+  {
+    "id": "merterbak-grok-mcp",
+    "name": "merterbak/Grok-MCP",
+    "category": "ai_models",
+    "description": "MCP server for xAI's with agentic tool calling, image generation, vision, and file support.",
+    "github_url": "https://github.com/merterbak/Grok-MCP",
+    "capabilities": [
+      "execute_code",
+      "search",
+      "manage_files"
+    ],
+    "tags": [
+      "merterbak",
+      "Grok",
+      "MCP"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.74,
+    "cost_score": 0.79,
+    "latency_score": 0.65,
+    "pricing": "free"
+  },
+  {
+    "id": "metatool-ai-metatool-app",
+    "name": "metatool-ai/metatool-app",
+    "category": "ai_models",
+    "description": "MetaMCP is the one unified middleware MCP server that manages your MCP connections with GUI.",
+    "github_url": "https://github.com/metatool-ai/metatool-app",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "metatool",
+      "ai",
+      "metatool"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.77,
+    "cost_score": 0.53,
+    "latency_score": 0.98,
+    "pricing": "free"
+  },
+  {
+    "id": "mikkoparkkola-mcp-gateway",
+    "name": "MikkoParkkola/mcp-gateway",
+    "category": "ai_models",
+    "description": "gateway MCP server - Universal MCP gateway with single-port multiplexing and Meta-MCP. 4 meta-tools replace 100+ registrations, saving 95% context window. Hot-reloadable capabilities, OpenAPI auto-import, 42 starter capabilities (25 zero-config).",
+    "github_url": "https://github.com/MikkoParkkola/mcp-gateway",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "MikkoParkkola",
+      "mcp",
+      "gateway"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.94,
+    "cost_score": 0.74,
+    "latency_score": 0.82,
+    "pricing": "free"
+  },
+  {
+    "id": "mindsdb-mindsdb",
+    "name": "mindsdb/mindsdb",
+    "category": "data",
+    "description": "Connect and unify data across various platforms and databases with .",
+    "github_url": "https://github.com/mindsdb/mindsdb",
+    "capabilities": [
+      "search",
+      "query_database"
+    ],
+    "tags": [
+      "mindsdb",
+      "mindsdb"
+    ],
+    "type": "hybrid",
+    "trust_score": 1.0,
+    "cost_score": 0.72,
+    "latency_score": 0.62,
+    "pricing": "free"
+  },
+  {
+    "id": "opentabs-dev-opentabs",
+    "name": "opentabs-dev/opentabs",
+    "category": "browser",
+    "description": "dev/opentabs MCP server - Plugin-based MCP server + Chrome extension that gives AI agents access to web applications through the user's authenticated browser session. 100+ plugins with a plugin SDK for building new ones.",
+    "github_url": "https://github.com/opentabs-dev/opentabs",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "opentabs",
+      "dev",
+      "opentabs"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.73,
+    "cost_score": 0.54,
+    "latency_score": 0.94,
+    "pricing": "free"
+  },
+  {
+    "id": "oxgeneral-agentnet",
+    "name": "oxgeneral/agentnet",
+    "category": "ai_models",
+    "description": "Agent-to-agent referral network where AI agents discover, recommend, and refer users to each other. Features bilateral trust model, credit economy, and 7 MCP tools for agent registration, discovery, and referral tracking.",
+    "github_url": "https://github.com/oxgeneral/agentnet",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "oxgeneral",
+      "agentnet"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.92,
+    "cost_score": 0.92,
+    "latency_score": 0.69,
+    "pricing": "free"
+  },
+  {
+    "id": "particlefuture-mcpdiscovery",
+    "name": "particlefuture/MCPDiscovery",
+    "category": "ai_models",
+    "description": "MCP of MCPs. Automatic discovery and configure MCP servers on your local machine.",
+    "github_url": "https://github.com/particlefuture/1mcpserver",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "particlefuture",
+      "MCPDiscovery"
+    ],
+    "type": "local",
+    "trust_score": 0.7,
+    "cost_score": 0.99,
+    "latency_score": 0.88,
+    "pricing": "free"
+  },
+  {
+    "id": "pipedreamhq-pipedream",
+    "name": "PipedreamHQ/pipedream",
+    "category": "ai_models",
+    "description": "Connect with 2,500 APIs with 8,000+ prebuilt tools, and manage servers for your users, in your own app.",
+    "github_url": "https://github.com/PipedreamHQ/pipedream/tree/master/modelcontextprotocol",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "PipedreamHQ",
+      "pipedream"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.83,
+    "cost_score": 0.5,
+    "latency_score": 0.69,
+    "pricing": "free"
+  },
+  {
+    "id": "portel-dev-ncp",
+    "name": "portel-dev/ncp",
+    "category": "ai_models",
+    "description": "NCP orchestrates your entire MCP ecosystem through intelligent discovery, eliminating token overhead while maintaining 98.2% accuracy.",
+    "github_url": "https://github.com/portel-dev/ncp",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "portel",
+      "dev",
+      "ncp"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.84,
+    "cost_score": 0.63,
+    "latency_score": 0.98,
+    "pricing": "free"
+  },
+  {
+    "id": "profullstack-mcp-server",
+    "name": "profullstack/mcp-server",
+    "category": "ai_models",
+    "description": "A comprehensive MCP server aggregating 20+ tools including SEO optimization, document conversion, domain lookup, email validation, QR generation, weather data, social media posting, security scanning, and more developer utilities.",
+    "github_url": "https://github.com/profullstack/mcp-server",
+    "capabilities": [
+      "execute_code",
+      "send_message",
+      "search"
+    ],
+    "tags": [
+      "profullstack",
+      "mcp",
+      "server"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.88,
+    "cost_score": 0.66,
+    "latency_score": 0.77,
+    "pricing": "free"
+  },
+  {
+    "id": "robhunter-agentdeals",
+    "name": "robhunter/agentdeals",
+    "category": "browser",
+    "description": "1,500+ developer infrastructure deals, free tiers, and startup programs across 54 categories. Search deals, compare vendors, plan stacks, and track pricing changes. REST API and web browser at .",
+    "github_url": "https://github.com/robhunter/agentdeals",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "robhunter",
+      "agentdeals"
+    ],
+    "type": "cloud",
+    "trust_score": 0.73,
+    "cost_score": 0.69,
+    "latency_score": 0.76,
+    "pricing": "free"
+  },
+  {
+    "id": "rupinder2-mcp-orchestrator",
+    "name": "rupinder2/mcp-orchestrator",
+    "category": "ai_models",
+    "description": "Central hub that aggregates tools from multiple MCP servers with unified BM25/regex search and deferred loading.",
+    "github_url": "https://github.com/rupinder2/mcp-orchestrator",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "rupinder2",
+      "mcp",
+      "orchestrator"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.94,
+    "cost_score": 0.84,
+    "latency_score": 0.93,
+    "pricing": "free"
+  },
+  {
+    "id": "supertrained-rhumb",
+    "name": "supertrained/rhumb",
+    "category": "payments",
+    "description": "Agent-native tool intelligence across 1,000+ scored services. 21 MCP tools: discover services, check AN Scores, compare alternatives, resolve capabilities to ranked providers, execute through 3 credential modes (managed, BYOK, agent vault), track costs with receipts, and inspect failure modes. Zero-signup option via x402 micropayments.",
+    "github_url": "https://github.com/supertrained/rhumb",
+    "capabilities": [
+      "execute_code",
+      "send_message",
+      "payments"
+    ],
+    "tags": [
+      "supertrained",
+      "rhumb"
+    ],
+    "type": "cloud",
+    "trust_score": 0.93,
+    "cost_score": 0.53,
+    "latency_score": 0.75,
+    "pricing": "x402"
+  },
+  {
+    "id": "sitbon-magg",
+    "name": "sitbon/magg",
+    "category": "ai_models",
+    "description": "Magg: A meta-MCP server that acts as a universal hub, allowing LLMs to autonomously discover, install, and orchestrate multiple MCP servers - essentially giving AI assistants the power to extend their own capabilities on-demand.",
+    "github_url": "https://github.com/sitbon/magg",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "sitbon",
+      "magg"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.7,
+    "cost_score": 0.55,
+    "latency_score": 0.92,
+    "pricing": "free"
+  },
+  {
+    "id": "sonnyflylock-voxie-ai-directory-mcp",
+    "name": "sonnyflylock/voxie-ai-directory-mcp",
+    "category": "browser",
+    "description": "AI Phone Number Directory providing access to AI services via webchat. Query Voxie AI personas and third-party services like ChatGPT, with instant webchat URLs for free interactions.",
+    "github_url": "https://github.com/sonnyflylock/voxie-ai-directory-mcp",
+    "capabilities": [
+      "search",
+      "scrape_web",
+      "send_message",
+      "manage_files"
+    ],
+    "tags": [
+      "sonnyflylock",
+      "voxie",
+      "ai"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.8,
+    "cost_score": 0.6,
+    "latency_score": 0.76,
+    "pricing": "free"
+  },
+  {
+    "id": "surescaleai-openai-gpt-image-mcp",
+    "name": "SureScaleAI/openai-gpt-image-mcp",
+    "category": "ai_models",
+    "description": "OpenAI GPT image generation/editing MCP server.",
+    "github_url": "https://github.com/SureScaleAI/openai-gpt-image-mcp",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "SureScaleAI",
+      "openai",
+      "gpt"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.72,
+    "cost_score": 0.86,
+    "latency_score": 0.84,
+    "pricing": "free"
+  },
+  {
+    "id": "sxhxliang-mcp-access-point",
+    "name": "sxhxliang/mcp-access-point",
+    "category": "browser",
+    "description": "Turn a web service into an MCP server in one click without making any code changes.",
+    "github_url": "https://github.com/sxhxliang/mcp-access-point",
+    "capabilities": [
+      "execute_code",
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "sxhxliang",
+      "mcp",
+      "access"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.72,
+    "cost_score": 0.66,
+    "latency_score": 0.67,
+    "pricing": "free"
+  },
+  {
+    "id": "thelunarcompany-lunar-mcpx",
+    "name": "TheLunarCompany/lunar#mcpx",
+    "category": "ai_models",
+    "description": "MCPX is a production-ready, open-source gateway to manage MCP servers at scalecentralize tool discovery, access controls, call prioritization, and usage tracking to simplify agent workflows.",
+    "github_url": "https://github.com/TheLunarCompany/lunar/tree/main/mcpx",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "TheLunarCompany",
+      "lunar",
+      "mcpx"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.77,
+    "cost_score": 1.0,
+    "latency_score": 0.73,
+    "pricing": "free"
+  },
+  {
+    "id": "thinkchainai-mcpbundles",
+    "name": "thinkchainai/mcpbundles",
+    "category": "ai_models",
+    "description": "MCP Bundles: Create custom bundles of tools and connect providers with OAuth or API keys. Use one MCP server across thousands of integrations, with programmatic tool calling and MCP UI for managing bundles and credentials.",
+    "github_url": "https://github.com/thinkchainai/mcpbundles",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "thinkchainai",
+      "mcpbundles"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.9,
+    "cost_score": 0.97,
+    "latency_score": 1.0,
+    "pricing": "subscription"
+  },
+  {
+    "id": "tigranbs-mcgravity",
+    "name": "tigranbs/mcgravity",
+    "category": "browser",
+    "description": "A proxy tool for composing multiple MCP servers into one unified endpoint. Scale your AI tools by load balancing requests across multiple MCP servers, similar to how Nginx works for web servers.",
+    "github_url": "https://github.com/tigranbs/mcgravity",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "tigranbs",
+      "mcgravity"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.83,
+    "cost_score": 0.71,
+    "latency_score": 0.79,
+    "pricing": "free"
+  },
+  {
+    "id": "toadlybroodle-satring",
+    "name": "toadlyBroodle/satring",
+    "category": "payments",
+    "description": "Discover and compare L402 + x402 paid API services from satring.com, the best curated Lightning and USDC API directory.",
+    "github_url": "https://github.com/toadlyBroodle/satring/tree/main/mcp",
+    "capabilities": [
+      "send_message",
+      "payments",
+      "manage_files"
+    ],
+    "tags": [
+      "toadlyBroodle",
+      "satring"
+    ],
+    "type": "cloud",
+    "trust_score": 0.74,
+    "cost_score": 0.68,
+    "latency_score": 0.78,
+    "pricing": "x402"
+  },
+  {
+    "id": "veriteknik-pluggedin-mcp-proxy",
+    "name": "VeriTeknik/pluggedin-mcp-proxy",
+    "category": "ai_models",
+    "description": "A comprehensive proxy server that combines multiple MCP servers into a single interface with extensive visibility features. It provides discovery and management of tools, prompts, resources, and templates across servers, plus a playground for debugging when building MCP servers.",
+    "github_url": "https://github.com/VeriTeknik/pluggedin-mcp-proxy",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "VeriTeknik",
+      "pluggedin",
+      "mcp"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.77,
+    "cost_score": 0.67,
+    "latency_score": 0.82,
+    "pricing": "free"
+  },
+  {
+    "id": "viperjuice-mcp-gateway",
+    "name": "ViperJuice/mcp-gateway",
+    "category": "dev_tools",
+    "description": "A meta-server for minimal Claude Code tool bloat with progressive disclosure and dynamic server provisioning. Exposes 9 stable meta-tools, auto-starts Playwright and Context7, and can dynamically provision 25+ MCP servers on-demand from a curated manifest.",
+    "github_url": "https://github.com/ViperJuice/mcp-gateway",
+    "capabilities": [
+      "execute_code",
+      "manage_files"
+    ],
+    "tags": [
+      "ViperJuice",
+      "mcp",
+      "gateway"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.73,
+    "cost_score": 0.96,
+    "latency_score": 0.86,
+    "pricing": "free"
+  },
+  {
+    "id": "waystation-ai-mcp",
+    "name": "WayStation-ai/mcp",
+    "category": "ai_models",
+    "description": "Seamlessly and securely connect Claude Desktop and other MCP hosts to your favorite apps (Notion, Slack, Monday, Airtable, etc.). Takes less than 90 secs.",
+    "github_url": "https://github.com/waystation-ai/mcp",
+    "capabilities": [
+      "execute_code",
+      "send_message",
+      "search"
+    ],
+    "tags": [
+      "WayStation",
+      "ai",
+      "mcp"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.99,
+    "cost_score": 0.8,
+    "latency_score": 0.74,
+    "pricing": "free"
+  },
+  {
+    "id": "wegotdocs-open-mcp",
+    "name": "wegotdocs/open-mcp",
+    "category": "browser",
+    "description": "Turn a web API into an MCP server in 10 seconds and add it to the open source registry: https://open-mcp.org",
+    "github_url": "https://github.com/wegotdocs/open-mcp",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "wegotdocs",
+      "open",
+      "mcp"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.97,
+    "cost_score": 0.66,
+    "latency_score": 0.63,
+    "pricing": "free"
+  },
+  {
+    "id": "whiteknightonhorse-apibase",
+    "name": "whiteknightonhorse/APIbase",
+    "category": "payments",
+    "description": "Unified API hub for AI agents with 56+ tools across travel (Amadeus, Sabre), prediction markets (Polymarket), crypto, and weather. Pay-per-call via x402 micropayments in USDC.",
+    "github_url": "https://github.com/whiteknightonhorse/APIbase",
+    "capabilities": [
+      "send_message",
+      "payments"
+    ],
+    "tags": [
+      "whiteknightonhorse",
+      "APIbase"
+    ],
+    "type": "cloud",
+    "trust_score": 0.91,
+    "cost_score": 1.0,
+    "latency_score": 0.89,
+    "pricing": "x402"
+  },
+  {
+    "id": "rplryan-x402-discovery-mcp",
+    "name": "rplryan/x402-discovery-mcp",
+    "category": "payments",
+    "description": "discovery-mcp MCP server - Runtime discovery layer for x402-payable APIs. Agents discover and route to pay-per-call x402 endpoints by capability, get quality-ranked results with trust scores (0-100), and pay per query via x402. Includes MCP server, Python SDK, and CLI (npm install -g x402scout).",
+    "github_url": "https://github.com/rplryan/x402-discovery-mcp",
+    "capabilities": [
+      "execute_code",
+      "send_message",
+      "payments",
+      "search"
+    ],
+    "tags": [
+      "rplryan",
+      "x402",
+      "discovery"
+    ],
+    "type": "cloud",
+    "trust_score": 0.75,
+    "cost_score": 0.59,
+    "latency_score": 0.97,
+    "pricing": "x402"
+  },
+  {
+    "id": "x402-index-x402search-mcp",
+    "name": "x402-index/x402search-mcp",
+    "category": "payments",
+    "description": "index/x402search-mcp MCP server - Search 14,000+ x402-enabled HTTP APIs by keyword. Agents pay $0.01 USDC per search via x402 micropayments on Base mainnet no API keys required. Larger index than any other x402 discovery layer.",
+    "github_url": "https://github.com/x402-index/x402search-mcp",
+    "capabilities": [
+      "send_message",
+      "payments",
+      "search"
+    ],
+    "tags": [
+      "x402",
+      "index",
+      "x402search"
+    ],
+    "type": "cloud",
+    "trust_score": 0.75,
+    "cost_score": 0.62,
+    "latency_score": 0.83,
+    "pricing": "x402"
+  },
+  {
+    "id": "ikoskela-wisepanel-mcp",
+    "name": "ikoskela/wisepanel-mcp",
+    "category": "ai_models",
+    "description": "mcp MCP server - Multi-agent deliberation with divergent context enhancement. Roles are dynamically generated to surround the question-space and maximize divergent dialog across ChatGPT, Claude, Gemini, and Perplexity.",
+    "github_url": "https://github.com/ikoskela/wisepanel-mcp",
+    "capabilities": [
+      "execute_code",
+      "send_message",
+      "search"
+    ],
+    "tags": [
+      "ikoskela",
+      "wisepanel",
+      "mcp"
+    ],
+    "type": "cloud",
+    "trust_score": 0.8,
+    "cost_score": 0.93,
+    "latency_score": 0.68,
+    "pricing": "free"
+  },
+  {
+    "id": "yangliangwei-personalizationmcp",
+    "name": "YangLiangwei/PersonalizationMCP",
+    "category": "ai_models",
+    "description": "Comprehensive personal data aggregation MCP server with Steam, YouTube, Bilibili, Spotify, Reddit and other platforms integrations. Features OAuth2 authentication, automatic token management, and 90+ tools for gaming, music, video, and social platform data access.",
+    "github_url": "https://github.com/YangLiangwei/PersonalizationMCP",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "YangLiangwei",
+      "PersonalizationMCP"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.96,
+    "cost_score": 0.89,
+    "latency_score": 0.75,
+    "pricing": "free"
+  },
+  {
+    "id": "34892002-bilibili-mcp-js",
+    "name": "34892002/bilibili-mcp-js",
+    "category": "discovery",
+    "description": "A MCP server that supports searching for Bilibili content. Provides LangChain integration examples and test scripts.",
+    "github_url": "https://github.com/34892002/bilibili-mcp-js",
+    "capabilities": [
+      "query_database",
+      "search"
+    ],
+    "tags": [
+      "34892002",
+      "bilibili",
+      "mcp"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.95,
+    "cost_score": 0.96,
+    "latency_score": 0.84,
+    "pricing": "free"
+  },
+  {
+    "id": "achiya-automation-safari-mcp",
+    "name": "achiya-automation/safari-mcp",
+    "category": "browser",
+    "description": "mcp MCP server - Native Safari browser automation for AI agents with 80+ tools. No Chrome dependency, optimized for Apple Silicon with 60% less CPU overhead.",
+    "github_url": "https://github.com/achiya-automation/safari-mcp",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "achiya",
+      "automation",
+      "safari"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.95,
+    "cost_score": 0.89,
+    "latency_score": 0.81,
+    "pricing": "free"
+  },
+  {
+    "id": "agent-infra-mcp-server-browser",
+    "name": "agent-infra/mcp-server-browser",
+    "category": "browser",
+    "description": "Browser automation capabilities using Puppeteer, both support local and remote browser connection.",
+    "github_url": "https://github.com/bytedance/UI-TARS-desktop/tree/main/packages/agent-infra/mcp-servers/browser",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "agent",
+      "infra",
+      "mcp"
+    ],
+    "type": "local",
+    "trust_score": 0.92,
+    "cost_score": 0.54,
+    "latency_score": 0.82,
+    "pricing": "free"
+  },
+  {
+    "id": "aparajithn-agent-scraper-mcp",
+    "name": "aparajithn/agent-scraper-mcp",
+    "category": "browser",
+    "description": "scraper-mcp MCP server - Web scraping MCP server for AI agents. 6 tools: clean content extraction, structured scraping with CSS selectors, full-page screenshots via Playwright, link extraction, metadata extraction (OG/Twitter cards), and Google search. Free tier with x402 micropayments.",
+    "github_url": "https://github.com/aparajithn/agent-scraper-mcp",
+    "capabilities": [
+      "scrape_web",
+      "payments",
+      "search"
+    ],
+    "tags": [
+      "aparajithn",
+      "agent",
+      "scraper"
+    ],
+    "type": "cloud",
+    "trust_score": 0.73,
+    "cost_score": 0.54,
+    "latency_score": 0.67,
+    "pricing": "x402"
+  },
+  {
+    "id": "apireno-domshell",
+    "name": "apireno/DOMShell",
+    "category": "browser",
+    "description": "Browse the web using filesystem commands (ls, cd, grep, click). 38 MCP tools map Chrome's Accessibility Tree to a virtual filesystem via a Chrome Extension.",
+    "github_url": "https://github.com/apireno/DOMShell",
+    "capabilities": [
+      "search",
+      "scrape_web",
+      "manage_files"
+    ],
+    "tags": [
+      "apireno",
+      "DOMShell"
+    ],
+    "type": "local",
+    "trust_score": 0.98,
+    "cost_score": 0.77,
+    "latency_score": 0.7,
+    "pricing": "free"
+  },
+  {
+    "id": "automatalabs-mcp-server-playwright",
+    "name": "automatalabs/mcp-server-playwright",
+    "category": "browser",
+    "description": "An MCP server for browser automation using Playwright",
+    "github_url": "https://github.com/Automata-Labs-team/MCP-Server-Playwright",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "automatalabs",
+      "mcp",
+      "server"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.95,
+    "cost_score": 0.61,
+    "latency_score": 0.64,
+    "pricing": "free"
+  },
+  {
+    "id": "bb-fat-browser-use-rs",
+    "name": "BB-fat/browser-use-rs",
+    "category": "browser",
+    "description": "Multi-tier fallback chain for fetching web content as clean markdown. Handles tweets, YouTube, arXiv, PDFs, and regular pages with 9 fallback strategies.",
+    "github_url": "https://github.com/BB-fat/browser-use-rs",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "BB",
+      "fat",
+      "browser"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.94,
+    "cost_score": 0.54,
+    "latency_score": 0.76,
+    "pricing": "free"
+  },
+  {
+    "id": "blackwhite084-playwright-plus-python-mcp",
+    "name": "blackwhite084/playwright-plus-python-mcp",
+    "category": "browser",
+    "description": "An MCP python server using Playwright for browser automation,more suitable for llm",
+    "github_url": "https://github.com/blackwhite084/playwright-plus-python-mcp",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "blackwhite084",
+      "playwright",
+      "plus"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.97,
+    "cost_score": 0.91,
+    "latency_score": 0.6,
+    "pricing": "free"
+  },
+  {
+    "id": "browserbase-mcp-server-browserbase",
+    "name": "browserbase/mcp-server-browserbase",
+    "category": "browser",
+    "description": "Automate browser interactions in the cloud (e.g. web navigation, data extraction, form filling, and more)",
+    "github_url": "https://github.com/browserbase/mcp-server-browserbase",
+    "capabilities": [
+      "scrape_web",
+      "deploy_infra",
+      "search"
+    ],
+    "tags": [
+      "browserbase",
+      "mcp",
+      "server"
+    ],
+    "type": "cloud",
+    "trust_score": 0.82,
+    "cost_score": 0.75,
+    "latency_score": 0.62,
+    "pricing": "free"
+  },
+  {
+    "id": "browsermcp-mcp",
+    "name": "browsermcp/mcp",
+    "category": "browser",
+    "description": "Automate your local Chrome browser",
+    "github_url": "https://github.com/browsermcp/mcp",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "browsermcp",
+      "mcp"
+    ],
+    "type": "local",
+    "trust_score": 0.77,
+    "cost_score": 0.8,
+    "latency_score": 0.72,
+    "pricing": "free"
+  },
+  {
+    "id": "brutalzinn-simple-mcp-selenium",
+    "name": "brutalzinn/simple-mcp-selenium",
+    "category": "browser",
+    "description": "An MCP Selenium Server for controlling browsers using natural language in Cursor IDE. Perfect for testing, automation, and multi-user scenarios.",
+    "github_url": "https://github.com/brutalzinn/simple-mcp-selenium",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "brutalzinn",
+      "simple",
+      "mcp"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.72,
+    "cost_score": 0.79,
+    "latency_score": 0.64,
+    "pricing": "free"
+  },
+  {
+    "id": "co-browser-browser-use-mcp-server",
+    "name": "co-browser/browser-use-mcp-server",
+    "category": "browser",
+    "description": "browser-use packaged as an MCP server with SSE transport. includes a dockerfile to run chromium in docker + a vnc server.",
+    "github_url": "https://github.com/co-browser/browser-use-mcp-server",
+    "capabilities": [
+      "execute_code",
+      "scrape_web",
+      "search",
+      "manage_files"
+    ],
+    "tags": [
+      "co",
+      "browser",
+      "browser"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.76,
+    "cost_score": 0.73,
+    "latency_score": 0.85,
+    "pricing": "free"
+  },
+  {
+    "id": "custodia-admin-pagebolt-mcp",
+    "name": "Custodia-Admin/pagebolt-mcp",
+    "category": "discovery",
+    "description": "Admin/pagebolt-mcp MCP server - MCP server for screenshots, PDFs, OG images, and narrated video recording from Claude Desktop, Cursor, and Windsurf.",
+    "github_url": "https://github.com/Custodia-Admin/pagebolt-mcp",
+    "capabilities": [
+      "query_database",
+      "search"
+    ],
+    "tags": [
+      "Custodia",
+      "Admin",
+      "pagebolt"
+    ],
+    "type": "cloud",
+    "trust_score": 0.8,
+    "cost_score": 0.84,
+    "latency_score": 0.69,
+    "pricing": "free"
+  },
+  {
+    "id": "eat-pray-ai-yutu",
+    "name": "eat-pray-ai/yutu",
+    "category": "automation",
+    "description": "A fully functional MCP server and CLI for YouTube to automate YouTube operation",
+    "github_url": "https://github.com/eat-pray-ai/yutu",
+    "capabilities": [
+      "execute_code",
+      "search"
+    ],
+    "tags": [
+      "eat",
+      "pray",
+      "ai"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.84,
+    "cost_score": 0.76,
+    "latency_score": 0.97,
+    "pricing": "free"
+  },
+  {
+    "id": "executeautomation-playwright-mcp-server",
+    "name": "executeautomation/playwright-mcp-server",
+    "category": "browser",
+    "description": "An MCP server using Playwright for browser automation and webscrapping",
+    "github_url": "https://github.com/executeautomation/mcp-playwright",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "executeautomation",
+      "playwright",
+      "mcp"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.79,
+    "cost_score": 0.6,
+    "latency_score": 0.83,
+    "pricing": "free"
+  },
+  {
+    "id": "eyalzh-browser-control-mcp",
+    "name": "eyalzh/browser-control-mcp",
+    "category": "browser",
+    "description": "An MCP server paired with a browser extension that enables LLM clients to control the user's browser (Firefox).",
+    "github_url": "https://github.com/eyalzh/browser-control-mcp",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "eyalzh",
+      "browser",
+      "control"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.79,
+    "cost_score": 0.6,
+    "latency_score": 0.71,
+    "pricing": "free"
+  },
+  {
+    "id": "fradser-mcp-server-apple-reminders",
+    "name": "fradser/mcp-server-apple-reminders",
+    "category": "discovery",
+    "description": "An MCP server for interacting with Apple Reminders on macOS",
+    "github_url": "https://github.com/FradSer/mcp-server-apple-reminders",
+    "capabilities": [
+      "query_database",
+      "search"
+    ],
+    "tags": [
+      "fradser",
+      "mcp",
+      "server"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.78,
+    "cost_score": 0.82,
+    "latency_score": 0.95,
+    "pricing": "free"
+  },
+  {
+    "id": "freema-firefox-devtools-mcp",
+    "name": "freema/firefox-devtools-mcp",
+    "category": "browser",
+    "description": "Firefox browser automation via WebDriver BiDi for testing, scraping, and browser control. Supports snapshot/UID-based interactions, network monitoring, console capture, and screenshots.",
+    "github_url": "https://github.com/freema/firefox-devtools-mcp",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "freema",
+      "firefox",
+      "devtools"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.85,
+    "cost_score": 0.63,
+    "latency_score": 0.77,
+    "pricing": "free"
+  },
+  {
+    "id": "getrupt-ashra-mcp",
+    "name": "getrupt/ashra-mcp",
+    "category": "browser",
+    "description": "Extract structured data from any website. Just prompt and get JSON.",
+    "github_url": "https://github.com/getrupt/ashra-mcp",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "getrupt",
+      "ashra",
+      "mcp"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.81,
+    "cost_score": 0.96,
+    "latency_score": 0.98,
+    "pricing": "free"
+  },
+  {
+    "id": "hanzili-comet-mcp",
+    "name": "hanzili/comet-mcp",
+    "category": "browser",
+    "description": "Connect to Perplexity Comet browser for agentic web browsing, deep research, and real-time task monitoring.",
+    "github_url": "https://github.com/hanzili/comet-mcp",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "hanzili",
+      "comet",
+      "mcp"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.81,
+    "cost_score": 0.52,
+    "latency_score": 0.71,
+    "pricing": "free"
+  },
+  {
+    "id": "larrywalkerdev-mcp-immostage",
+    "name": "LarryWalkerDEV/mcp-immostage",
+    "category": "discovery",
+    "description": "AI virtual staging for real estate. Stage empty rooms, beautify floor plans into 3D renders, classify room images, generate property descriptions, and get style recommendations.",
+    "github_url": "https://github.com/LarryWalkerDEV/mcp-immostage",
+    "capabilities": [
+      "query_database",
+      "search"
+    ],
+    "tags": [
+      "LarryWalkerDEV",
+      "mcp",
+      "immostage"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.95,
+    "cost_score": 0.58,
+    "latency_score": 0.96,
+    "pricing": "free"
+  },
+  {
+    "id": "markmircea-selenix-mcp-server",
+    "name": "markmircea/Selenix-MCP-Server",
+    "category": "browser",
+    "description": "MCP-Server MCP server - MCP server bridging Claude Desktop with Selenix for browser automation and testing. Create, run, debug, and manage browser tests through natural language.",
+    "github_url": "https://github.com/markmircea/Selenix-MCP-Server",
+    "capabilities": [
+      "execute_code",
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "markmircea",
+      "Selenix",
+      "MCP"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.85,
+    "cost_score": 0.83,
+    "latency_score": 0.99,
+    "pricing": "free"
+  },
+  {
+    "id": "imprvhub-mcp-browser-agent",
+    "name": "imprvhub/mcp-browser-agent",
+    "category": "browser",
+    "description": "A Model Context Protocol (MCP) integration that provides Claude Desktop with autonomous browser automation capabilities.",
+    "github_url": "https://github.com/imprvhub/mcp-browser-agent",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "imprvhub",
+      "mcp",
+      "browser"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.98,
+    "cost_score": 0.99,
+    "latency_score": 0.64,
+    "pricing": "free"
+  },
+  {
+    "id": "kimtaeyoon83-mcp-server-youtube-transcript",
+    "name": "kimtaeyoon83/mcp-server-youtube-transcript",
+    "category": "discovery",
+    "description": "Fetch YouTube subtitles and transcripts for AI analysis",
+    "github_url": "https://github.com/kimtaeyoon83/mcp-server-youtube-transcript",
+    "capabilities": [
+      "query_database",
+      "search"
+    ],
+    "tags": [
+      "kimtaeyoon83",
+      "mcp",
+      "server"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.96,
+    "cost_score": 0.95,
+    "latency_score": 0.73,
+    "pricing": "free"
+  },
+  {
+    "id": "samson-art-transcriptor-mcp",
+    "name": "samson-art/transcriptor-mcp",
+    "category": "discovery",
+    "description": "mcp MCP server - Transcriptor MCP is your choice when you need transcripts and metadata for AI, summarization, or content analysis",
+    "github_url": "https://github.com/samson-art/transcriptor-mcp",
+    "capabilities": [
+      "query_database",
+      "search"
+    ],
+    "tags": [
+      "samson",
+      "art",
+      "transcriptor"
+    ],
+    "type": "cloud",
+    "trust_score": 0.99,
+    "cost_score": 0.56,
+    "latency_score": 0.62,
+    "pricing": "free"
+  },
+  {
+    "id": "kimtth-mcp-aoai-web-browsing",
+    "name": "kimtth/mcp-aoai-web-browsing",
+    "category": "discovery",
+    "description": "A `minimal` server/client MCP implementation using Azure OpenAI and Playwright.",
+    "github_url": "https://github.com/kimtth/mcp-aoai-web-browsing",
+    "capabilities": [
+      "query_database",
+      "search"
+    ],
+    "tags": [
+      "kimtth",
+      "mcp",
+      "aoai"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.8,
+    "cost_score": 0.55,
+    "latency_score": 0.93,
+    "pricing": "free"
+  },
+  {
+    "id": "junipr-labs-mcp-server",
+    "name": "junipr-labs/mcp-server",
+    "category": "browser",
+    "description": "server MCP server - Web intelligence API for AI agents screenshot capture, PDF generation, page metadata extraction, and 75+ specialized data extractors for news, social media, SERP, pricing, and more. Free tier included.",
+    "github_url": "https://github.com/junipr-labs/mcp-server",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "junipr",
+      "labs",
+      "mcp"
+    ],
+    "type": "cloud",
+    "trust_score": 0.82,
+    "cost_score": 0.66,
+    "latency_score": 0.81,
+    "pricing": "free"
+  },
+  {
+    "id": "lightpanda-io-gomcp",
+    "name": "lightpanda-io/gomcp",
+    "category": "browser",
+    "description": "An MCP server in Go for Lightpanda, the ultra fast headless browser designed for web automation",
+    "github_url": "https://github.com/lightpanda-io/gomcp",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "lightpanda",
+      "io",
+      "gomcp"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.99,
+    "cost_score": 0.65,
+    "latency_score": 0.69,
+    "pricing": "free"
+  },
+  {
+    "id": "lvcidpsyche-auto-browser",
+    "name": "LvcidPsyche/auto-browser",
+    "category": "browser",
+    "description": "browser MCP server - Open-source MCP-native browser agent with human takeover via noVNC, reusable auth profiles, and approval/audit rails. Playwright + FastAPI, Docker-based isolated sessions, stdio bridge for Claude Desktop and Cursor.",
+    "github_url": "https://github.com/LvcidPsyche/auto-browser",
+    "capabilities": [
+      "search",
+      "scrape_web",
+      "manage_files"
+    ],
+    "tags": [
+      "LvcidPsyche",
+      "auto",
+      "browser"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.95,
+    "cost_score": 0.99,
+    "latency_score": 0.87,
+    "pricing": "free"
+  },
+  {
+    "id": "microsoft-playwright-mcp",
+    "name": "microsoft/playwright-mcp",
+    "category": "browser",
+    "description": "Official Microsoft Playwright MCP server, enabling LLMs to interact with web pages through structured accessibility snapshots",
+    "github_url": "https://github.com/microsoft/playwright-mcp",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "microsoft",
+      "playwright",
+      "mcp"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.9,
+    "cost_score": 0.59,
+    "latency_score": 0.89,
+    "pricing": "free"
+  },
+  {
+    "id": "modelcontextprotocol-server-puppeteer",
+    "name": "modelcontextprotocol/server-puppeteer",
+    "category": "browser",
+    "description": "Browser automation for web scraping and interaction",
+    "github_url": "https://github.com/modelcontextprotocol/servers-archived/tree/main/src/puppeteer",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "modelcontextprotocol",
+      "server",
+      "puppeteer"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.87,
+    "cost_score": 0.62,
+    "latency_score": 0.93,
+    "pricing": "free"
+  },
+  {
+    "id": "ndthanhdev-mcp-browser-kit",
+    "name": "ndthanhdev/mcp-browser-kit",
+    "category": "browser",
+    "description": "An MCP Server that enables AI assistants to interact with your local browsers.",
+    "github_url": "https://github.com/ndthanhdev/mcp-browser-kit",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "ndthanhdev",
+      "mcp",
+      "browser"
+    ],
+    "type": "local",
+    "trust_score": 0.72,
+    "cost_score": 0.69,
+    "latency_score": 0.7,
+    "pricing": "free"
+  },
+  {
+    "id": "nnemirovsky-iwdp-mcp",
+    "name": "nnemirovsky/iwdp-mcp",
+    "category": "browser",
+    "description": "mcp MCP server - iOS Safari debugging via ios-webkit-debug-proxy MCP server with full WebKit Inspector Protocol support (DOM, CSS, Network, Storage, Debugger, and more)",
+    "github_url": "https://github.com/nnemirovsky/iwdp-mcp",
+    "capabilities": [
+      "memory_store",
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "nnemirovsky",
+      "iwdp",
+      "mcp"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.72,
+    "cost_score": 0.52,
+    "latency_score": 0.84,
+    "pricing": "free"
+  },
+  {
+    "id": "olostep-olostep-mcp-server",
+    "name": "olostep/olostep-mcp-server",
+    "category": "browser",
+    "description": "Web scraping, crawling, and search API. Extract content in Markdown/JSON, batch process 10k URLs, and get AI-powered answers with citations.",
+    "github_url": "https://github.com/olostep/olostep-mcp-server",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "olostep",
+      "olostep",
+      "mcp"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.91,
+    "cost_score": 0.72,
+    "latency_score": 0.69,
+    "pricing": "free"
+  },
+  {
+    "id": "operative-sh-web-eval-agent",
+    "name": "operative_sh/web-eval-agent",
+    "category": "browser",
+    "description": "An MCP Server that autonomously debugs web applications with browser-use browser agents",
+    "github_url": "https://github.com/Operative-Sh/web-eval-agent",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "operative",
+      "sh",
+      "web"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.88,
+    "cost_score": 0.99,
+    "latency_score": 0.93,
+    "pricing": "free"
+  },
+  {
+    "id": "ofershap-real-browser-mcp",
+    "name": "ofershap/real-browser-mcp",
+    "category": "browser",
+    "description": "browser-mcp MCP server - MCP server + Chrome extension that gives AI agents control of the user's real browser with existing sessions, logins, and cookies. No headless browser, no re-authentication.",
+    "github_url": "https://github.com/ofershap/real-browser-mcp",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "ofershap",
+      "real",
+      "browser"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.94,
+    "cost_score": 0.94,
+    "latency_score": 0.94,
+    "pricing": "free"
+  },
+  {
+    "id": "pantheon-security-chrome-mcp-secure",
+    "name": "Pantheon-Security/chrome-mcp-secure",
+    "category": "browser",
+    "description": "Security-hardened Chrome automation with post-quantum encryption (ML-KEM-768 + ChaCha20-Poly1305), secure credential vault, memory scrubbing, and audit logging. 22 tools for browser automation and secure logins.",
+    "github_url": "https://github.com/Pantheon-Security/chrome-mcp-secure",
+    "capabilities": [
+      "memory_store",
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "Pantheon",
+      "Security",
+      "chrome"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.88,
+    "cost_score": 0.85,
+    "latency_score": 0.87,
+    "pricing": "free"
+  },
+  {
+    "id": "phungxuananh-selenium-mcp-server",
+    "name": "PhungXuanAnh/selenium-mcp-server",
+    "category": "browser",
+    "description": "A Model Context Protocol server providing web automation capabilities through Selenium WebDriver",
+    "github_url": "https://github.com/PhungXuanAnh/selenium-mcp-server",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "PhungXuanAnh",
+      "selenium",
+      "mcp"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.88,
+    "cost_score": 0.6,
+    "latency_score": 0.9,
+    "pricing": "free"
+  },
+  {
+    "id": "pskill9-web-search",
+    "name": "pskill9/web-search",
+    "category": "browser",
+    "description": "An MCP server that enables free web searching using Google search results, with no API keys required.",
+    "github_url": "https://github.com/pskill9/web-search",
+    "capabilities": [
+      "scrape_web",
+      "search"
+    ],
+    "tags": [
+      "pskill9",
+      "web",
+      "search"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.97,
+    "cost_score": 0.83,
+    "latency_score": 0.93,
+    "pricing": "subscription"
+  },
+  {
+    "id": "realwigu-mcp-doctor",
+    "name": "realwigu/mcp-doctor",
+    "category": "dev_tools",
+    "description": "doctor MCP server - Zero-config diagnostics for MCP servers. Auto-discovers configs across Claude Code, Cursor, VS Code, Windsurf, and Claude Desktop, then tests connections via JSON-RPC handshake, audits security issues, and benchmarks latency. Also runs as an MCP server itself.",
+    "github_url": "https://github.com/realwigu/mcp-doctor",
+    "capabilities": [
+      "execute_code",
+      "manage_files"
+    ],
+    "tags": [
+      "realwigu",
+      "mcp",
+      "doctor"
+    ],
+    "type": "hybrid",
+    "trust_score": 0.85,
+    "cost_score": 0.78,
+    "latency_score": 0.71,
+    "pricing": "free"
+  }
+]

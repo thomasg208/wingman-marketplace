@@ -1,0 +1,11 @@
+.window,
+.window * {
+  box-sizing: border-box;
+}
+.window {
+  background: rgba(128, 128, 128, 0.3);
+  border-radius: 46px;
+  height: 720px;
+  position: relative;
+  backdrop-filter: var(--blur-backdrop-filter, blur(50px));
+}
